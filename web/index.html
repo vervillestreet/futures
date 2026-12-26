@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meridian — The world in 2126</title><style>__CSS__</style></head>
+<body><div id="app">
+<header><div class="brand"><svg viewBox="0 0 42 42" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.55"><circle cx="21" cy="21" r="17"/><g transform="rotate(-26 21 21)"><ellipse cx="21" cy="21" rx="8" ry="17"/><path d="M4 21h34M7 12q14 5 28 0M7 30q14-5 28 0M21 1v40"/></g></svg><span class="word">Meridian</span></div>
+<nav><button class="active" id="atlas">Atlas</button><button id="conflicts">Conflicts</button><button id="forecasts">Forecasts</button><button id="methods">Methodology</button></nav>
+<div id="find"><i data-i="search"></i><input id="search" type="search" aria-label="Search countries" placeholder="Search countries" autocomplete="off"><kbd>/</kbd><div class="pop" id="results" hidden></div></div>
+<button id="expand" aria-label="Toggle full screen" title="Full screen"><i data-i="maximize"></i></button>
+</header>
+<main><section id="map"><canvas id="geo" aria-label="Political map. Drag to pan. Use search to choose a country."></canvas>
+<div class="toolbar"><div><button class="tool" id="layers"><i data-i="layers"></i><span>Political map</span><i data-i="chevron-down"></i></button><div id="layerMenu" class="pop" hidden></div></div><button class="tool" id="scenario"><i data-i="git-fork"></i><span>Panel mean</span><i data-i="chevron-down"></i></button></div>
+<div id="pins"></div><div id="hover" hidden></div>
+<div class="zoom"><button title="Zoom in" aria-label="Zoom in" id="plus"><i data-i="plus"></i></button><button title="Zoom out" aria-label="Zoom out" id="minus"><i data-i="minus"></i></button><button title="Fit world" aria-label="Fit world" id="fit"><i data-i="scan"></i></button></div>
+<div id="frontBadge" hidden></div><div id="legend"></div><button id="edit" class="tool"><i data-i="pen-line"></i>Edit borders</button>
+</section><aside id="panel"></aside></main>
+<footer><div class="transport"><button id="prev" aria-label="Previous turning point"><i data-i="skip-back"></i></button><button id="play" aria-label="Play timeline"></button><button id="next" aria-label="Next turning point"><i data-i="skip-forward"></i></button></div>
+<div id="year"></div><div id="rail"><div id="ticks"></div><div id="track"></div><input type="range" id="scrub" min="0" max="100" value="100" aria-label="Forecast year"><div id="years"></div></div><button id="rate" title="Playback speed">1×</button></footer></div>
+<dialog id="dialog"><div id="content"></div><button id="close" aria-label="Close"><i data-i="x"></i></button></dialog>
+<script>__JS__</script></body></html>

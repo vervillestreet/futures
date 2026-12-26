@@ -1,0 +1,117 @@
+/// Atlas UI. Browser controls project the ui.web accessibility tree.
+/// The map is a separate geographic surface in the same browser host.
+namespace preview
+
+@derive(Copy)
+priv enum Msg { Year(u64), Layer(u64), Play, Tick, Points, Branch(u64), Speed, Fronts, Path(u64) }
+
+@derive(Copy)
+priv struct Model {
+    elapsed: u64 = 100
+    layer: u64 = 0
+    path: u64 = 0
+    playing: bool = false
+    points: bool = true
+    branch: u64 = 1
+    speed: u64 = 1
+    fronts: bool = true
+}
+
+priv fn layer_button(mut v: ui.View<Msg>, s: Model, key: str, i: u64) {
+    v.button(key, key, .Layer(i))
+    v.describe_u64(0, if i == s.layer { 1 } else { 0 })
+}
+
+pub fn draw(s: Model, mut v: ui.View<Msg>) {
+    v.col("atlas", ui.Box {}, |mut v| {
+        v.button("play", if s.playing { "Pause" } else { "Play" }, .Play)
+        v.button("advance", "Advance", .Tick)
+        ui.kit.slider(mut v, "timeline", "Year", s.elapsed.to_f32(),
+            ui.kit.SliderSpec { max: 100.0, step: 1.0, width: 1016.0 },
+            .Light, |x| { Msg.Year(x.to_u64()) })
+        layer_button(mut v, s, "Political", 0)
+        layer_button(mut v, s, "Population", 1)
+        layer_button(mut v, s, "Economy", 2)
+        layer_button(mut v, s, "Military", 3)
+        layer_button(mut v, s, "Electricity", 4)
+        v.button("points", "Turning points", .Points)
+        v.describe_u64(0, if s.points { 1 } else { 0 })
+        let branches = ["Panel borders", "New frontiers", "2026 borders"]
+        ui.kit.tabs(mut v, "branches", branches, s.branch, .Underline, .Light, |i| { Msg.Branch(i) })
+        v.button("speed", "Speed", .Speed)
+        v.describe_u64(0, s.speed)
+        v.button("fronts", "Conflict fronts", .Fronts)
+        v.describe_u64(0, if s.fronts { 1 } else { 0 })
+        for i in 0u64..11 {
+            v.button("path$i", "Panel $i", .Path(i))
+            v.describe_u64(0, if i == s.path { 1 } else { 0 })
+        }
+    })
+}
+
+pub fn on(mut s: Model, move msg: Msg, move cmds: ui.Cmds<Msg>) -> ui.Cmds<Msg> {
+    match msg {
+        .Year(n) => { s.elapsed = std.num.min(n, 100)
+            s.playing = false }
+        .Play => { if s.elapsed == 100 { s.elapsed = 0 }
+            s.playing = !s.playing }
+        .Tick => { if s.playing && s.elapsed < 100 { s.elapsed += 1 }
+            if s.elapsed == 100 { s.playing = false } }
+        .Points => s.points = !s.points
+        .Branch(i) => s.branch = i
+        .Fronts => s.fronts = !s.fronts
+        .Speed => s.speed = if s.speed == 4 { 1 } else { s.speed * 2 }
+        .Layer(i) => s.layer = i
+        .Path(i) => s.path = i
+    }
+    cmds
+}
+
+/// Blend the UN path before extrapolating. 'prior' is the blended value in 2090.
+@export("read_surface_people")
+pub fn people(t: f64, medium: f64, variant: f64, weight: f64, prior: f64) -> f64 {
+    let p = medium + (variant - medium) * weight * std.num.min(t / 24.0, 1.0)
+    if t <= 74.0 || prior <= 0.0 || p <= 0.0 { return p }
+    p * std.f64.exp(std.f64.ln(p / prior) * 2.5 * (1.0 - std.f64.exp((74.0 - t) / 25.0)))
+}
+
+/// Two compound growth regimes. GDP and electricity use start from per-person levels.
+@export("read_surface_compound")
+pub fn compound(base: f64, t: f64, early: f64, late: f64) -> f64 {
+    base * std.f64.pow(1.0 + early / 100.0, std.num.min(24.0, t))
+        * std.f64.pow(1.0 + late / 100.0, std.num.max(0.0, t - 24.0))
+}
+
+/// Transition from a reported share or force density to a regional assumption.
+@export("read_surface_transition")
+pub fn transition(base: f64, t: f64, target: f64) -> f64 {
+    if base == 0.0 { return 0.0 }
+    base + (target - base) * t / 100.0
+}
+
+test "projection endpoints and demographic tail" {
+    assert people(0.0, 10.0, 20.0, 0.5, 0.0) == 10.0
+    assert people(24.0, 10.0, 20.0, 0.5, 0.0) == 15.0
+    assert people(100.0, 10.0, 20.0, 0.5, 15.0) == 15.0
+    assert transition(0.0, 100.0, 4.0) == 0.0
+    assert transition(2.0, 50.0, 4.0) == 3.0
+    assert compound(1.0, 25.0, 0.0, 2.0) == 1.02
+}
+
+test "keyed controls replay through a headless scene" {
+    let s = Model {}
+    let w = ui.Scene.open<Msg>(128, 1200.0, 1300.0)
+    let sh = ui.FakeShell {}
+    let _ = w.step_with(s, mut sh, ui.OutlineText {}, draw)
+    let root = ui.key("atlas")
+    w.input_with(mut s, .Activate { id: root.child("play") }, draw, on)
+    assert s.elapsed == 0 && s.playing
+    w.input_with(mut s, .Activate { id: root.child("advance") }, draw, on)
+    assert s.elapsed == 1
+    w.input_with(mut s, .Activate { id: root.child("speed") }, draw, on)
+    assert s.speed == 2
+    w.input_with(mut s, .Activate { id: root.child("fronts") }, draw, on)
+    assert !s.fronts
+    w.input_with(mut s, .Activate { id: root.child("Military") }, draw, on)
+    assert s.layer == 3
+}
