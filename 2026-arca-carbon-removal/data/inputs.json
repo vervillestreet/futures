@@ -1,0 +1,56 @@
+{
+  "as_of": "2026-12-26",
+  "arca": {
+    "usd_millions": "84.0",
+    "tonnes": 170771,
+    "first_year": 2031,
+    "last_year": 2039,
+    "plant_tonnes_a_year": 24000,
+    "total_sales_signed_cad_millions": "300",
+    "microsoft_tonnes": 300000,
+    "source": "Arca release, December 17, 2026; Frontier, December 17, 2026; BetaKit, December 2026, on the Microsoft contract"
+  },
+  "frontier_long_run_cost_usd": {
+    "low": 80,
+    "high": 120,
+    "source": "Frontier, December 17, 2026"
+  },
+  "federal_commitment_cad_millions": {
+    "value": "10",
+    "source": "Forbes, November 19, 2026"
+  },
+  "exchange_rate": {
+    "cad_per_usd": "1.4378",
+    "date": "2026-12-10"
+  },
+  "discount_rates": [
+    "0.08",
+    "0.10",
+    "0.15"
+  ],
+  "contracts": {
+    "source": "Frontier announcement for each contract, May 2023 to December 2026 (value and tonnes at signing); Frontier portfolio page read December 26, 2026 (contracted now, delivered). null means not on the page or not announced.",
+    "rows": [
+      {"seller": "Heirloom", "method": "Direct air capture", "signed": 2023, "usd_millions": "26.6", "tonnes_at_signing": 26900, "contracted_now": null, "delivered": null},
+      {"seller": "280 Earth", "method": "Direct air capture", "signed": 2024, "usd_millions": "40.0", "tonnes_at_signing": 61571, "contracted_now": 61571, "delivered": "0"},
+      {"seller": "Phlair", "method": "Direct air capture", "signed": 2025, "usd_millions": "30.6", "tonnes_at_signing": 47000, "contracted_now": 47276, "delivered": "0"},
+      {"seller": "44.01", "method": "Mineralization (in situ)", "signed": 2026, "usd_millions": "11.7", "tonnes_at_signing": 20932, "contracted_now": 20932, "delivered": "0"},
+      {"seller": "Arca", "method": "Mineralization (mine waste)", "signed": 2026, "usd_millions": "84.0", "tonnes_at_signing": 170771, "contracted_now": 171151, "delivered": "91.2"},
+      {"seller": "Charm Industrial", "method": "Biomass storage", "signed": 2023, "usd_millions": "53.0", "tonnes_at_signing": 112000, "contracted_now": 112003, "delivered": "247.081"},
+      {"seller": "CarbonRun", "method": "River liming", "signed": 2024, "usd_millions": "25.4", "tonnes_at_signing": 55442, "contracted_now": 56753, "delivered": "148"},
+      {"seller": "CREW", "method": "Wastewater alkalinity", "signed": 2024, "usd_millions": "32.1", "tonnes_at_signing": 71878, "contracted_now": 72492, "delivered": "1886"},
+      {"seller": "CarbonCapture Inc.", "method": "Direct air capture", "signed": 2023, "usd_millions": "20.0", "tonnes_at_signing": 45500, "contracted_now": null, "delivered": null},
+      {"seller": "Reverion", "method": "Biomass storage", "signed": 2025, "usd_millions": "41.0", "tonnes_at_signing": 96000, "contracted_now": 96000, "delivered": "0"},
+      {"seller": "Eion (now Terradot)", "method": "Field weathering", "signed": 2025, "usd_millions": "33.0", "tonnes_at_signing": 78707, "contracted_now": null, "delivered": null},
+      {"seller": "Vaulted Deep", "method": "Biomass storage", "signed": 2024, "usd_millions": "58.3", "tonnes_at_signing": 152480, "contracted_now": 154146, "delivered": "68651"},
+      {"seller": "Lithos", "method": "Field weathering", "signed": 2023, "usd_millions": "57.1", "tonnes_at_signing": 154240, "contracted_now": 154880, "delivered": "13906.816"},
+      {"seller": "NULIFE", "method": "Biomass storage", "signed": 2025, "usd_millions": "44.2", "tonnes_at_signing": 122000, "contracted_now": 122775, "delivered": "2355.9"},
+      {"seller": "Arbor", "method": "Biomass storage", "signed": 2025, "usd_millions": "41.0", "tonnes_at_signing": 116000, "contracted_now": 121002, "delivered": "0"},
+      {"seller": "Hafslund Celsio", "method": "Biomass storage", "signed": 2025, "usd_millions": "31.6", "tonnes_at_signing": 100000, "contracted_now": 99998, "delivered": "0"},
+      {"seller": "Terradot", "method": "Field weathering", "signed": 2024, "usd_millions": "27.0", "tonnes_at_signing": 90000, "contracted_now": 170890, "delivered": "2000"},
+      {"seller": "Planetary", "method": "Ocean alkalinity", "signed": 2025, "usd_millions": "31.3", "tonnes_at_signing": 115211, "contracted_now": 116964, "delivered": "6424"},
+      {"seller": "CO280", "method": "Biomass storage", "signed": 2024, "usd_millions": "48.0", "tonnes_at_signing": 224500, "contracted_now": 224446, "delivered": "0"},
+      {"seller": "Stockholm Exergi", "method": "Biomass storage", "signed": 2025, "usd_millions": "48.6", "tonnes_at_signing": null, "contracted_now": 179998, "delivered": "0"}
+    ]
+  }
+}

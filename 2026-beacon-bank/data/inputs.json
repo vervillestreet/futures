@@ -1,0 +1,16 @@
+{
+  "as_of": "2026-12-25",
+  "framework_opened": "2026-06-25",
+  "beacon": {
+    "first_notice": "2026-12-19", "weekly_notices": 4,
+    "source": "Beacon release, December 18, 2026; Canada Gazette, Part I, December 19, 2026"
+  },
+  "targets": {
+    "phase_2_months": 12, "phase_3_months": 3, "objection_days": 30, "minister": null,
+    "source": "OSFI, Streamlined Approvals Framework for Targeted New Entrants, application process page. OSFI calls its timelines indicative and publishes none for the Minister's step."
+  },
+  "earlier_applicants": [
+    {"name": "Questrade", "start": "2019-07-01", "stage": "2025-03-15", "stage_name": "incorporated", "end": "2025-11-01", "end_label": "opened to operate", "note": "Only the year of the start is reported, so it is placed at mid-year. BetaKit."},
+    {"name": "KOHO", "start": "2022-07-01", "stage": "2026-03-07", "stage_name": "public notice", "end": "2026-12-26", "end_label": "no decision found", "note": "Only the year of the start is reported, so it is placed at mid-year. Canada Gazette, March 7, 2026. The end is the date of our last check."}
+  ]
+}

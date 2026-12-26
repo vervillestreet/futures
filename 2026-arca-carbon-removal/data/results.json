@@ -1,0 +1,81 @@
+{
+  "price": {
+    "usd": 492,
+    "cad": 707,
+    "average_of_others": 386,
+    "above_average": 0.28,
+    "other_contracts": 18,
+    "by_seller": {
+      "Heirloom": 989,
+      "Phlair": 651,
+      "280 Earth": 650,
+      "44.01": 559,
+      "Arca": 492,
+      "Charm Industrial": 473,
+      "CarbonRun": 458,
+      "CREW": 447,
+      "CarbonCapture Inc.": 440,
+      "Reverion": 427,
+      "Eion (now Terradot)": 419,
+      "Vaulted Deep": 382,
+      "Lithos": 370,
+      "NULIFE": 362,
+      "Arbor": 353,
+      "Hafslund Celsio": 316,
+      "Terradot": 300,
+      "Planetary": 272,
+      "CO280": 214
+    }
+  },
+  "value_today": {
+    "0.08": 43,
+    "0.10": 37,
+    "0.15": 25
+  },
+  "revenue_a_year": 9.3,
+  "share_of_plant_sold": 0.79,
+  "delivery": {
+    "sellers": 17,
+    "contracted": 1983277,
+    "delivered": 95710,
+    "share": 0.048,
+    "largest": "Vaulted Deep",
+    "largest_share": 0.72,
+    "share_without_largest": 0.015,
+    "by_seller": {
+      "Vaulted Deep": 0.44536,
+      "Lithos": 0.08979,
+      "Planetary": 0.05492,
+      "CREW": 0.02602,
+      "NULIFE": 0.01919,
+      "Terradot": 0.0117,
+      "CarbonRun": 0.00261,
+      "Charm Industrial": 0.00221,
+      "Arca": 0.00053,
+      "280 Earth": 0.0,
+      "Phlair": 0.0,
+      "44.01": 0.0,
+      "Reverion": 0.0,
+      "Arbor": 0.0,
+      "Hafslund Celsio": 0.0,
+      "CO280": 0.0,
+      "Stockholm Exergi": 0.0
+    }
+  },
+  "no_longer_listed": {
+    "sellers": [
+      "Heirloom",
+      "CarbonCapture Inc."
+    ],
+    "usd_millions": 46.6,
+    "tonnes": 72400
+  },
+  "rest_of_sales": {
+    "frontier_cad_millions": 121,
+    "usd_a_tonne_if_all_microsoft": 416
+  },
+  "federal_commitment": {
+    "tonnes": 14140,
+    "months_of_output": 7.1
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "credit": {
+    "manufacturing": {
+      "Montréal": 13125.0,
+      "highest region": 21875.0
+    },
+    "computers": {
+      "Montréal": 14250.0,
+      "highest region": 23750.0
+    }
+  },
+  "write_off_gain": {
+    "manufacturing": 0,
+    "computers": 608
+  },
+  "five_years": {
+    "tax_relief": 4562.6,
+    "subsidy_cuts": 1753.3,
+    "difference": 2809.3
+  },
+  "bridge": {
+    "strategy_a_year": 592.6,
+    "share_of_one_year": 0.153
+  }
+}

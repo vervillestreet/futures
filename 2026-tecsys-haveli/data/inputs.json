@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-24",
+  "unit": "CAD millions unless noted",
+  "offer": {
+    "per_share": "60.00", "equity_fully_diluted": "897.0", "termination_fee": "31.4", "reverse_termination_fee": "47.1",
+    "source": "Tecsys release, December 15, 2026"
+  },
+  "prices": {
+    "december_3": "43.00", "december_14": "38.44", "december_24": "59.40",
+    "source": "Closing prices, CAD per share, Investing.com"
+  },
+  "tecsys": {
+    "cash": "25.842", "short_term_investments": "12.252", "leases": "4.981",
+    "revenue_fiscal_2026": "193.1", "revenue_first_half_2027": "106.012", "revenue_first_half_2026": "94.601",
+    "recurring_saas_revenue": "97.8", "adjusted_ebitda_trailing": "26.641",
+    "source": "Tecsys fiscal 2026 and second-quarter fiscal 2027 results; balance sheet at October 31, 2026"
+  },
+  "october_quarter": {
+    "revenue": "55.964", "revenue_year_earlier": "48.641", "hardware": "9.205", "hardware_year_earlier": "4.192",
+    "change_by_line": {"SaaS": "4.150", "Hardware": "5.013", "Licences": "0.032", "Maintenance": "-0.352", "Services": "-1.520"},
+    "source": "Tecsys second-quarter fiscal 2027 results"
+  },
+  "comparable_deals": [
+    {"target": "Couchbase", "buyer": "Haveli", "year": 2025, "currency": "USD", "enterprise_value": "1358.2", "revenue": null, "recurring": "252.1", "ebitda": null, "note": "US$1.5 billion announced value less US$141.8 million of cash"},
+    {"target": "Copperleaf", "buyer": "IFS", "year": 2024, "currency": "CAD", "enterprise_value": "870.5", "revenue": "85.444", "recurring": "64.6", "ebitda": null, "note": "C$1.0 billion announced value less cash and investments"},
+    {"target": "Logility", "buyer": "Aptean", "year": 2025, "currency": "USD", "enterprise_value": "395.6", "revenue": "103.0", "recurring": null, "ebitda": "15.7", "note": "US$14.30 on 33.555 million basic shares less US$84.2 million of cash; guidance midpoints"},
+    {"target": "E2open", "buyer": "WiseTech", "year": 2025, "currency": "USD", "enterprise_value": "2100", "revenue": "607.7", "recurring": null, "ebitda": "215.5", "note": "Announced enterprise value"}
+  ],
+  "return_test": {
+    "annual_returns": ["0.15", "0.20"], "exit_multiples": [15, 20, 25], "growth": ["0.08", "0.12", "0.15"], "years": 5,
+    "source": "Our assumptions, not Haveli's plan. No debt, fees or cash earned along the way."
+  }
+}

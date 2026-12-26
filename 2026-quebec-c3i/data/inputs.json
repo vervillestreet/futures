@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-12-24",
+  "example": {"purchase": 100000, "in_use": 2028, "discount_rate": "0.08", "note": "Our assumptions. Québec tax only. Tax is saved at each year end."},
+  "credit": {
+    "rates": {"Montréal": "0.15", "highest region": "0.25"},
+    "excluded_per_item": {"manufacturing": 12500, "computers": 5000},
+    "source": "Québec Budget 2020-21, Additional Information; December 10, 2026 update for the end date"
+  },
+  "write_off": {
+    "general_corporate_tax_rate": "0.115",
+    "first_year_now": {"manufacturing": "1.00", "computers": "0.55"},
+    "later_years_now": {"manufacturing": "1.00", "computers": "0.55"},
+    "first_year_new": "1.00",
+    "source": "Québec tax-expenditure sheet 210408 (current law) and December 10, 2026 update (new rule). Manufacturing equipment acquired after 2024 and ready before 2030."
+  },
+  "flows": {
+    "years": ["2026-27", "2027-28", "2028-29", "2029-30", "2030-31"],
+    "tax_relief": ["251.9", "1097.8", "1100.7", "882.5", "1229.7"],
+    "subsidy_cuts": ["228", "245", "234.3", "491.2", "554.8"],
+    "unit": "CAD millions",
+    "source": "Québec economic update, December 10, 2026, Table B.10"
+  },
+  "bridge": {
+    "bridge_2027_28": "90.5", "strategy_appropriations_five_years": "2963", "unit": "CAD millions",
+    "source": "Québec Budget 2026-27, Budget Plan, pages B.23 to B.28; QRIIS² 2022-2027, Table 1"
+  }
+}
