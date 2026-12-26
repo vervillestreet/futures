@@ -1210,7 +1210,7 @@ function act(action) {
       if (playing) press('Pause')
       const r = briefs[val]
       const paper = esc(papers[val] || papers['caucasus-aegean'])
-        .replace(/\[([^\]]+)\]\(\/home\/drew\/drews\/[^)]+\)/g, '$1')
+        .replace(/\[([^\]]+)\]\((?!https?:)[^)\s]+\)/g, '$1')
         .replace(
           /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
           '<a rel="noopener" target="_blank" href="$2">$1</a>',

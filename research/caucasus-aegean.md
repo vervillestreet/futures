@@ -1,6 +1,6 @@
 # Caucasus and Aegean: conditional century scenarios
 
-Evidence cutoff: **25 December 2026**; atlas horizon: **2126**. These are conditional political scenarios, not predictions or calibrated probabilities. Following [review.md](/home/drew/drews/research/review.md), legal texts, official claims and scenario inference are labelled separately. [ballots.csv](/home/drew/drews/data/ballots.csv) contains no proposition for either case and supplies no odds here.
+Evidence cutoff: **25 December 2026**; atlas horizon: **2126**. These are conditional political scenarios, not predictions or calibrated probabilities. Following [review.md](../research/review.md), legal texts, official claims and scenario inference are labelled separately. [ballots.csv](../data/ballots.csv) contains no proposition for either case and supplies no odds here.
 
 ## Syunik through 2126: sovereign transit or contested administration, then withdrawal
 
