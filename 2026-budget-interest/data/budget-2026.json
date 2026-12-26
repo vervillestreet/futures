@@ -1,0 +1,408 @@
+{
+ "unit": "CAD billions, fiscal years ending March 31",
+ "sources": {
+  "summary": {
+   "title": "Budget 2026, Annex 1, Table A1.8, Summary statement of transactions",
+   "publisher": "Department of Finance Canada",
+   "published": "2026-11-05",
+   "url": "https://www.budget.canada.ca/2026/report-rapport/anx1-en.html#t8",
+   "page_sha256": "b296ca4c4a31768615f7eea983e2b1ebcae9ad86685f6cbb5f249ea4465b99eb"
+  },
+  "programs": {
+   "title": "Budget 2026, Annex 1, Table A1.10, The expense outlook",
+   "publisher": "Department of Finance Canada",
+   "published": "2026-11-05",
+   "url": "https://www.budget.canada.ca/2026/report-rapport/anx1-en.html#t10",
+   "page_sha256": "b296ca4c4a31768615f7eea983e2b1ebcae9ad86685f6cbb5f249ea4465b99eb"
+  },
+  "operating": {
+   "title": "Budget 2026, Annex 1, Table A1.6, Day-to-day operating balance",
+   "publisher": "Department of Finance Canada",
+   "published": "2026-11-05",
+   "url": "https://www.budget.canada.ca/2026/report-rapport/anx1-en.html"
+  },
+  "sensitivity": {
+   "title": "Budget 2026, Annex 1, Table A1.18, Estimated impact of a sustained 100-basis-point increase in all interest rates on federal revenues, expenses, and budgetary balance",
+   "publisher": "Department of Finance Canada",
+   "published": "2026-11-05",
+   "url": "https://www.budget.canada.ca/2026/report-rapport/anx1-en.html"
+  },
+  "history": {
+   "title": "Fiscal Reference Tables, November 2026, Table 1, Fiscal transactions",
+   "publisher": "Department of Finance Canada",
+   "published": "2026-11",
+   "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2026/part-1.html#tbl1",
+   "page_sha256": "3eb2937b28f07610601d1f50ff4ae3fdade52d2e7ccfe42d3e5e0ccaf86056e3"
+  }
+ },
+ "summary": [
+  {
+   "year": "2025-26",
+   "revenue": "526.4",
+   "program_expenses": "498.5",
+   "interest": "53.5",
+   "actuarial_losses": "13.6",
+   "balance": "-39.3",
+   "debt_to_gdp_pct": "40.2"
+  },
+  {
+   "year": "2026-27",
+   "revenue": "540.3",
+   "program_expenses": "542.7",
+   "interest": "60.2",
+   "actuarial_losses": "-0.4",
+   "balance": "-62.3",
+   "debt_to_gdp_pct": "39.9"
+  },
+  {
+   "year": "2027-28",
+   "revenue": "564.2",
+   "program_expenses": "559.3",
+   "interest": "67.3",
+   "actuarial_losses": "0.2",
+   "balance": "-62.5",
+   "debt_to_gdp_pct": "40.2"
+  },
+  {
+   "year": "2028-29",
+   "revenue": "581.5",
+   "program_expenses": "568.3",
+   "interest": "73.8",
+   "actuarial_losses": "-3.0",
+   "balance": "-57.6",
+   "debt_to_gdp_pct": "40.4"
+  },
+  {
+   "year": "2029-30",
+   "revenue": "607.7",
+   "program_expenses": "586.3",
+   "interest": "78.4",
+   "actuarial_losses": "-3.6",
+   "balance": "-53.4",
+   "debt_to_gdp_pct": "40.3"
+  },
+  {
+   "year": "2030-31",
+   "revenue": "629.1",
+   "program_expenses": "600.2",
+   "interest": "85.5",
+   "actuarial_losses": "-3.7",
+   "balance": "-52.9",
+   "debt_to_gdp_pct": "40.1"
+  }
+ ],
+ "programs_2026_27_to_2030_31": {
+  "Old Age Security program": [
+   "89.4",
+   "109.5"
+  ],
+  "Employment Insurance benefits": [
+   "32.9",
+   "35.0"
+  ],
+  "Canada Child Benefit": [
+   "31.2",
+   "35.7"
+  ],
+  "Canada Health Transfer": [
+   "57.4",
+   "67.7"
+  ],
+  "Equalization": [
+   "27.2",
+   "31.9"
+  ],
+  "Territorial Formula Financing": [
+   "5.8",
+   "7.2"
+  ],
+  "Canada-wide early learning and child care": [
+   "10.3",
+   "8.8"
+  ],
+  "Other transfer payments": [
+   "122.4",
+   "129.2"
+  ],
+  "Other direct program expenses": [
+   "150.0",
+   "159.5"
+  ],
+  "Public debt charges": [
+   "60.2",
+   "85.5"
+  ]
+ },
+ "operating": [
+  {
+   "year": "2025-26",
+   "day_to_day_expenses": "534.6",
+   "forgone_tax_revenue_added_back": "6.3",
+   "reported_operating_balance": "-2.0"
+  },
+  {
+   "year": "2026-27",
+   "day_to_day_expenses": "553.7",
+   "forgone_tax_revenue_added_back": "9.9",
+   "reported_operating_balance": "-3.5"
+  },
+  {
+   "year": "2027-28",
+   "day_to_day_expenses": "569.8",
+   "forgone_tax_revenue_added_back": "16.8",
+   "reported_operating_balance": "11.2"
+  },
+  {
+   "year": "2028-29",
+   "day_to_day_expenses": "578.2",
+   "forgone_tax_revenue_added_back": "16.9",
+   "reported_operating_balance": "20.3"
+  },
+  {
+   "year": "2029-30",
+   "day_to_day_expenses": "598.0",
+   "forgone_tax_revenue_added_back": "14.9",
+   "reported_operating_balance": "24.6"
+  },
+  {
+   "year": "2030-31",
+   "day_to_day_expenses": "618.1",
+   "forgone_tax_revenue_added_back": "14.2",
+   "reported_operating_balance": "25.2"
+  }
+ ],
+ "rate_shock_100bp": {
+  "year_1": {
+   "revenues": "3.1",
+   "expenses": "7.2",
+   "balance": "-4.1"
+  },
+  "year_2": {
+   "revenues": "4.4",
+   "expenses": "10.0",
+   "balance": "-5.6"
+  },
+  "year_4": {
+   "revenues": "6.8",
+   "expenses": "14.7",
+   "balance": "-7.9"
+  }
+ },
+ "history": [
+  {
+   "year": "1983-84",
+   "revenue": "65.261",
+   "interest": "20.43"
+  },
+  {
+   "year": "1984-85",
+   "revenue": "71.999",
+   "interest": "24.887"
+  },
+  {
+   "year": "1985-86",
+   "revenue": "77.742",
+   "interest": "27.657"
+  },
+  {
+   "year": "1986-87",
+   "revenue": "86.746",
+   "interest": "28.718"
+  },
+  {
+   "year": "1987-88",
+   "revenue": "97.215",
+   "interest": "31.223"
+  },
+  {
+   "year": "1988-89",
+   "revenue": "106.349",
+   "interest": "35.532"
+  },
+  {
+   "year": "1989-90",
+   "revenue": "115.887",
+   "interest": "41.246"
+  },
+  {
+   "year": "1990-91",
+   "revenue": "119.685",
+   "interest": "45.034"
+  },
+  {
+   "year": "1991-92",
+   "revenue": "126.086",
+   "interest": "43.861"
+  },
+  {
+   "year": "1992-93",
+   "revenue": "124.486",
+   "interest": "41.332"
+  },
+  {
+   "year": "1993-94",
+   "revenue": "123.873",
+   "interest": "40.099"
+  },
+  {
+   "year": "1994-95",
+   "revenue": "130.791",
+   "interest": "44.185"
+  },
+  {
+   "year": "1995-96",
+   "revenue": "140.257",
+   "interest": "49.407"
+  },
+  {
+   "year": "1996-97",
+   "revenue": "149.889",
+   "interest": "47.281"
+  },
+  {
+   "year": "1997-98",
+   "revenue": "160.864",
+   "interest": "43.12"
+  },
+  {
+   "year": "1998-99",
+   "revenue": "165.52",
+   "interest": "43.303"
+  },
+  {
+   "year": "1999-00",
+   "revenue": "176.408",
+   "interest": "43.384"
+  },
+  {
+   "year": "2000-01",
+   "revenue": "194.349",
+   "interest": "43.892"
+  },
+  {
+   "year": "2001-02",
+   "revenue": "183.93",
+   "interest": "39.651"
+  },
+  {
+   "year": "2002-03",
+   "revenue": "190.57",
+   "interest": "37.27"
+  },
+  {
+   "year": "2003-04",
+   "revenue": "200.788",
+   "interest": "35.769"
+  },
+  {
+   "year": "2004-05",
+   "revenue": "214.237",
+   "interest": "34.118"
+  },
+  {
+   "year": "2005-06",
+   "revenue": "224.343",
+   "interest": "33.772"
+  },
+  {
+   "year": "2006-07",
+   "revenue": "238.397",
+   "interest": "33.945"
+  },
+  {
+   "year": "2007-08",
+   "revenue": "245.525",
+   "interest": "33.325"
+  },
+  {
+   "year": "2008-09",
+   "revenue": "237.286",
+   "interest": "28.269"
+  },
+  {
+   "year": "2009-10",
+   "revenue": "220.611",
+   "interest": "26.562"
+  },
+  {
+   "year": "2010-11",
+   "revenue": "239.255",
+   "interest": "28.61"
+  },
+  {
+   "year": "2011-12",
+   "revenue": "246.682",
+   "interest": "29.038"
+  },
+  {
+   "year": "2012-13",
+   "revenue": "254.41",
+   "interest": "25.533"
+  },
+  {
+   "year": "2013-14",
+   "revenue": "270.012",
+   "interest": "24.729"
+  },
+  {
+   "year": "2014-15",
+   "revenue": "279.905",
+   "interest": "24.207"
+  },
+  {
+   "year": "2015-16",
+   "revenue": "292.608",
+   "interest": "21.837"
+  },
+  {
+   "year": "2016-17",
+   "revenue": "290.868",
+   "interest": "21.232"
+  },
+  {
+   "year": "2017-18",
+   "revenue": "311.216",
+   "interest": "21.889"
+  },
+  {
+   "year": "2018-19",
+   "revenue": "332.218",
+   "interest": "23.266"
+  },
+  {
+   "year": "2019-20",
+   "revenue": "334.131",
+   "interest": "24.447"
+  },
+  {
+   "year": "2020-21",
+   "revenue": "316.446",
+   "interest": "20.358"
+  },
+  {
+   "year": "2021-22",
+   "revenue": "413.277",
+   "interest": "24.487"
+  },
+  {
+   "year": "2022-23",
+   "revenue": "447.815",
+   "interest": "34.955"
+  },
+  {
+   "year": "2023-24",
+   "revenue": "459.549",
+   "interest": "47.273"
+  },
+  {
+   "year": "2024-25",
+   "revenue": "510.951",
+   "interest": "53.41"
+  },
+  {
+   "year": "2025-26",
+   "revenue": "526.412",
+   "interest": "53.541"
+  }
+ ]
+}

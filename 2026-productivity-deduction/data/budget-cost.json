@@ -1,0 +1,23 @@
+{
+ "unit": "CAD millions",
+ "fiscal_years": [
+  "2026-27",
+  "2027-28",
+  "2028-29",
+  "2029-30",
+  "2030-31"
+ ],
+ "productivity_mega_deduction": [
+  "2015",
+  "8870",
+  "8895",
+  "7020",
+  "9255"
+ ],
+ "source": {
+  "title": "Budget 2026, Chapter 1, measures table",
+  "publisher": "Department of Finance Canada",
+  "published": "2026-11-05",
+  "url": "https://www.budget.canada.ca/2026/report-rapport/chap1-en.html"
+ }
+}

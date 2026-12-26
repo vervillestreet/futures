@@ -1,0 +1,483 @@
+{
+ "assumptions": {
+  "purchase": "1000000",
+  "federal_tax_rate": "0.15",
+  "discount_rate": "0.08"
+ },
+ "cases": [
+  {
+   "case": "General equipment, bought and in use Oct 2026",
+   "class": "8",
+   "current_first_year": "0.3",
+   "bill_first_year": "1",
+   "year_one": "105000",
+   "present_value": "27777.78",
+   "by_year": [
+    "105000",
+    "-21000",
+    "-16800",
+    "-13440",
+    "-10752",
+    "-8601.6",
+    "-6881.28",
+    "-5505.02",
+    "-4404.02",
+    "-3523.22",
+    "-2818.57",
+    "-2254.86",
+    "-1803.89",
+    "-1443.11",
+    "-1154.49"
+   ]
+  },
+  {
+   "case": "Computers in use in 2027",
+   "class": "50",
+   "current_first_year": "0.55",
+   "bill_first_year": "1",
+   "year_one": "67500",
+   "present_value": "7936.51",
+   "by_year": [
+    "67500",
+    "-37125",
+    "-16706.25",
+    "-7517.81",
+    "-3383.02",
+    "-1522.36",
+    "-685.0607",
+    "-308.2773",
+    "-138.7248",
+    "-62.4262",
+    "-28.0918",
+    "-12.6413",
+    "-5.6886",
+    "-2.5599",
+    "-1.1519"
+   ]
+  },
+  {
+   "case": "Computers in use by Dec 2026",
+   "class": "50",
+   "current_first_year": "1",
+   "bill_first_year": "1",
+   "year_one": "0",
+   "present_value": "0",
+   "by_year": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "case": "Manufacturing machinery in use in 2027",
+   "class": "43",
+   "current_first_year": "1",
+   "bill_first_year": "1",
+   "year_one": "0",
+   "present_value": "0",
+   "by_year": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  },
+  {
+   "case": "General equipment bought before Sept 15, 2026",
+   "class": "8",
+   "current_first_year": "0.3",
+   "bill_first_year": "0.3",
+   "year_one": "0",
+   "present_value": "0",
+   "by_year": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  }
+ ],
+ "by_discount_rate": [
+  {
+   "discount_rate": "0",
+   "present_value": "0"
+  },
+  {
+   "discount_rate": "0.04",
+   "present_value": "16826.92"
+  },
+  {
+   "discount_rate": "0.08",
+   "present_value": "27777.78"
+  },
+  {
+   "discount_rate": "0.12",
+   "present_value": "35156.25"
+  }
+ ],
+ "by_income": [
+  {
+   "income": "100000",
+   "claims_stop_at_income": {
+    "year_one": "0",
+    "present_value": "0"
+   },
+   "losses_carried_forward": {
+    "year_one": "0",
+    "present_value": "1962"
+   }
+  },
+  {
+   "income": "150000",
+   "claims_stop_at_income": {
+    "year_one": "0",
+    "present_value": "0"
+   },
+   "losses_carried_forward": {
+    "year_one": "0",
+    "present_value": "5772.31"
+   }
+  },
+  {
+   "income": "200000",
+   "claims_stop_at_income": {
+    "year_one": "0",
+    "present_value": "0"
+   },
+   "losses_carried_forward": {
+    "year_one": "0",
+    "present_value": "10080.04"
+   }
+  },
+  {
+   "income": "250000",
+   "claims_stop_at_income": {
+    "year_one": "0",
+    "present_value": "0"
+   },
+   "losses_carried_forward": {
+    "year_one": "0",
+    "present_value": "13608.05"
+   }
+  },
+  {
+   "income": "300000",
+   "claims_stop_at_income": {
+    "year_one": "0",
+    "present_value": "0"
+   },
+   "losses_carried_forward": {
+    "year_one": "0",
+    "present_value": "15883.7"
+   }
+  },
+  {
+   "income": "350000",
+   "claims_stop_at_income": {
+    "year_one": "7500",
+    "present_value": "1984.13"
+   },
+   "losses_carried_forward": {
+    "year_one": "7500",
+    "present_value": "18232.74"
+   }
+  },
+  {
+   "income": "400000",
+   "claims_stop_at_income": {
+    "year_one": "15000",
+    "present_value": "3968.25"
+   },
+   "losses_carried_forward": {
+    "year_one": "15000",
+    "present_value": "19699.74"
+   }
+  },
+  {
+   "income": "450000",
+   "claims_stop_at_income": {
+    "year_one": "22500",
+    "present_value": "5952.38"
+   },
+   "losses_carried_forward": {
+    "year_one": "22500",
+    "present_value": "21166.74"
+   }
+  },
+  {
+   "income": "500000",
+   "claims_stop_at_income": {
+    "year_one": "30000",
+    "present_value": "7936.51"
+   },
+   "losses_carried_forward": {
+    "year_one": "30000",
+    "present_value": "22633.74"
+   }
+  },
+  {
+   "income": "550000",
+   "claims_stop_at_income": {
+    "year_one": "37500",
+    "present_value": "9920.63"
+   },
+   "losses_carried_forward": {
+    "year_one": "37500",
+    "present_value": "23148.15"
+   }
+  },
+  {
+   "income": "600000",
+   "claims_stop_at_income": {
+    "year_one": "45000",
+    "present_value": "11904.76"
+   },
+   "losses_carried_forward": {
+    "year_one": "45000",
+    "present_value": "23662.55"
+   }
+  },
+  {
+   "income": "650000",
+   "claims_stop_at_income": {
+    "year_one": "52500",
+    "present_value": "13888.89"
+   },
+   "losses_carried_forward": {
+    "year_one": "52500",
+    "present_value": "24176.95"
+   }
+  },
+  {
+   "income": "700000",
+   "claims_stop_at_income": {
+    "year_one": "60000",
+    "present_value": "15873.02"
+   },
+   "losses_carried_forward": {
+    "year_one": "60000",
+    "present_value": "24691.36"
+   }
+  },
+  {
+   "income": "750000",
+   "claims_stop_at_income": {
+    "year_one": "67500",
+    "present_value": "17857.14"
+   },
+   "losses_carried_forward": {
+    "year_one": "67500",
+    "present_value": "25205.76"
+   }
+  },
+  {
+   "income": "800000",
+   "claims_stop_at_income": {
+    "year_one": "75000",
+    "present_value": "19841.27"
+   },
+   "losses_carried_forward": {
+    "year_one": "75000",
+    "present_value": "25720.16"
+   }
+  },
+  {
+   "income": "850000",
+   "claims_stop_at_income": {
+    "year_one": "82500",
+    "present_value": "21825.4"
+   },
+   "losses_carried_forward": {
+    "year_one": "82500",
+    "present_value": "26234.57"
+   }
+  },
+  {
+   "income": "900000",
+   "claims_stop_at_income": {
+    "year_one": "90000",
+    "present_value": "23809.52"
+   },
+   "losses_carried_forward": {
+    "year_one": "90000",
+    "present_value": "26748.97"
+   }
+  },
+  {
+   "income": "950000",
+   "claims_stop_at_income": {
+    "year_one": "97500",
+    "present_value": "25793.65"
+   },
+   "losses_carried_forward": {
+    "year_one": "97500",
+    "present_value": "27263.37"
+   }
+  },
+  {
+   "income": "1000000",
+   "claims_stop_at_income": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   },
+   "losses_carried_forward": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   }
+  },
+  {
+   "income": "1050000",
+   "claims_stop_at_income": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   },
+   "losses_carried_forward": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   }
+  },
+  {
+   "income": "1100000",
+   "claims_stop_at_income": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   },
+   "losses_carried_forward": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   }
+  },
+  {
+   "income": "1150000",
+   "claims_stop_at_income": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   },
+   "losses_carried_forward": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   }
+  },
+  {
+   "income": "1200000",
+   "claims_stop_at_income": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   },
+   "losses_carried_forward": {
+    "year_one": "105000",
+    "present_value": "27777.78"
+   }
+  }
+ ],
+ "machinery_2024": {
+  "Construction": {
+   "total": "14086.1",
+   "parts": {
+    "Computers and office equipment": "1388.1",
+    "Trucks, buses and other vehicles": "4106.2",
+    "Other industrial machinery": "8587.9"
+   },
+   "not_shown": "3.9"
+  },
+  "Manufacturing": {
+   "total": "21993.8",
+   "parts": {
+    "Computers and office equipment": "802.3",
+    "Trucks, buses and other vehicles": "526.5",
+    "Other industrial machinery": "3123",
+    "Cars and light trucks": "311.4",
+    "Processing equipment": "15216.6"
+   },
+   "not_shown": "2014"
+  },
+  "Transportation and warehousing": {
+   "total": "16775.5",
+   "parts": {
+    "Computers and office equipment": "1278.1",
+    "Trucks, buses and other vehicles": "6082.3",
+    "Other industrial machinery": "948.5",
+    "Cars and light trucks": "368.7",
+    "Processing equipment": "146.8"
+   },
+   "not_shown": "7951.1"
+  }
+ },
+ "budget_cost_five_years": "36055",
+ "sector_tax_rate_cut": [
+  {
+   "sector": "Agriculture and fishing",
+   "points": "13.6"
+  },
+  {
+   "sector": "Construction",
+   "points": "5.3"
+  },
+  {
+   "sector": "Forestry",
+   "points": "7.7"
+  },
+  {
+   "sector": "Manufacturing and processing",
+   "points": "0.8"
+  },
+  {
+   "sector": "Retail trade",
+   "points": "2.3"
+  },
+  {
+   "sector": "Services",
+   "points": "5.7"
+  },
+  {
+   "sector": "Transportation and storage",
+   "points": "15.6"
+  },
+  {
+   "sector": "Utilities",
+   "points": "6.3"
+  },
+  {
+   "sector": "Wholesale trade",
+   "points": "2.7"
+  },
+  {
+   "sector": "All sectors",
+   "points": "6.6"
+  }
+ ]
+}

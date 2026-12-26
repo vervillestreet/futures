@@ -1,0 +1,61 @@
+{
+ "unit": "percent",
+ "source": {
+  "title": "Budget 2026, Chapter 1, Chart 1.1, Marginal effective tax rate by sector",
+  "publisher": "Department of Finance Canada",
+  "published": "2026-11-05",
+  "url": "https://www.budget.canada.ca/2026/report-rapport/chap1-en.html"
+ },
+ "sectors": [
+  {
+   "sector": "Agriculture and fishing",
+   "before": "7.6",
+   "after": "-6.0"
+  },
+  {
+   "sector": "Construction",
+   "before": "18.3",
+   "after": "13.0"
+  },
+  {
+   "sector": "Forestry",
+   "before": "9.5",
+   "after": "1.8"
+  },
+  {
+   "sector": "Manufacturing and processing",
+   "before": "-0.4",
+   "after": "-1.2"
+  },
+  {
+   "sector": "Retail trade",
+   "before": "21.6",
+   "after": "19.3"
+  },
+  {
+   "sector": "Services",
+   "before": "15.6",
+   "after": "9.9"
+  },
+  {
+   "sector": "Transportation and storage",
+   "before": "13.3",
+   "after": "-2.3"
+  },
+  {
+   "sector": "Utilities",
+   "before": "13.4",
+   "after": "7.1"
+  },
+  {
+   "sector": "Wholesale trade",
+   "before": "21.3",
+   "after": "18.6"
+  },
+  {
+   "sector": "All sectors",
+   "before": "13.0",
+   "after": "6.4"
+  }
+ ]
+}

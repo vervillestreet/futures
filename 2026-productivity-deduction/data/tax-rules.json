@@ -1,0 +1,49 @@
+{
+ "note": "First-year deduction as a share of cost, and the declining-balance rate after that. Current-law shares come from section 1100(2), element A, of the Income Tax Regulations as amended by Statutes of Canada 2026, c. 3 (Bill C-15): class rate x (1 + factor).",
+ "proposal_applies_to_property_acquired_on_or_after": "2026-09-15",
+ "classes": {
+  "8": {
+   "label": "Class 8: general equipment and furniture",
+   "rate": "0.20",
+   "first_year": {
+    "before_2027": "0.30",
+    "2027_to_2029": "0.30"
+   }
+  },
+  "43": {
+   "label": "Class 43: manufacturing machinery that would have been Class 53 in 2025",
+   "rate": "0.30",
+   "first_year": {
+    "before_2027": "1.00",
+    "2027_to_2029": "1.00"
+   }
+  },
+  "50": {
+   "label": "Class 50: computers and systems software",
+   "rate": "0.55",
+   "first_year": {
+    "before_2027": "1.00",
+    "2027_to_2029": "0.55"
+   }
+  }
+ },
+ "sources": [
+  {
+   "title": "Statutes of Canada 2026, c. 3, s. 103 (current first-year factors)",
+   "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/section-103.html"
+  },
+  {
+   "title": "Canada Revenue Agency, Classes of depreciable property (class rates)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/classes.html"
+  },
+  {
+   "title": "Bill C-43, first reading, November 26, 2026 (proposal)",
+   "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading"
+  },
+  {
+   "title": "Bill C-43, LEGISinfo: second reading December 7, 2026, referred to the Finance Committee",
+   "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43",
+   "page_as_of": "2026-12-25"
+  }
+ ]
+}

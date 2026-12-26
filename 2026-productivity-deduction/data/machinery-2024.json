@@ -1,0 +1,107 @@
+{
+ "unit": "CAD millions, nominal, 2024",
+ "source": {
+  "title": "Statistics Canada, Table 34-10-0039-01, release of February 25, 2026",
+  "url": "https://doi.org/10.25318/3410003901-eng",
+  "archive_sha256": "10b66bccb96b9a38150120a99a4d2d97d22543a4bb468cc2248772b39f78d6c0",
+  "licence": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+ },
+ "industries": {
+  "Construction": {
+   "Computers and office equipment": {
+    "value": "1388.1",
+    "vector": "v95929967",
+    "flag": ""
+   },
+   "Trucks, buses and other vehicles": {
+    "value": "4106.2",
+    "vector": "v95929963",
+    "flag": ""
+   },
+   "Other industrial machinery": {
+    "value": "8587.9",
+    "vector": "v95929966",
+    "flag": ""
+   },
+   "Cars and light trucks": {
+    "value": null,
+    "vector": "v95929962",
+    "flag": "suppressed"
+   },
+   "Processing equipment": {
+    "value": null,
+    "vector": "v95929965",
+    "flag": "suppressed"
+   },
+   "Total machinery and equipment": {
+    "value": "14086.1",
+    "vector": "v95929961",
+    "flag": ""
+   }
+  },
+  "Manufacturing": {
+   "Computers and office equipment": {
+    "value": "802.3",
+    "vector": "v95930069",
+    "flag": ""
+   },
+   "Trucks, buses and other vehicles": {
+    "value": "526.5",
+    "vector": "v95930065",
+    "flag": ""
+   },
+   "Other industrial machinery": {
+    "value": "3123.0",
+    "vector": "v95930068",
+    "flag": ""
+   },
+   "Cars and light trucks": {
+    "value": "311.4",
+    "vector": "v95930064",
+    "flag": ""
+   },
+   "Processing equipment": {
+    "value": "15216.6",
+    "vector": "v95930067",
+    "flag": ""
+   },
+   "Total machinery and equipment": {
+    "value": "21993.8",
+    "vector": "v95930063",
+    "flag": ""
+   }
+  },
+  "Transportation and warehousing": {
+   "Computers and office equipment": {
+    "value": "1278.1",
+    "vector": "v95930375",
+    "flag": ""
+   },
+   "Trucks, buses and other vehicles": {
+    "value": "6082.3",
+    "vector": "v95930371",
+    "flag": ""
+   },
+   "Other industrial machinery": {
+    "value": "948.5",
+    "vector": "v95930374",
+    "flag": ""
+   },
+   "Cars and light trucks": {
+    "value": "368.7",
+    "vector": "v95930370",
+    "flag": ""
+   },
+   "Processing equipment": {
+    "value": "146.8",
+    "vector": "v95930373",
+    "flag": ""
+   },
+   "Total machinery and equipment": {
+    "value": "16775.5",
+    "vector": "v95930369",
+    "flag": ""
+   }
+  }
+ }
+}

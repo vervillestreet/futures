@@ -1,0 +1,479 @@
+{
+ "unit": "CAD billions, fiscal years ending March 31",
+ "changes": [
+  {
+   "start": "2025-26",
+   "end": "2030-31",
+   "from": {
+    "balance": "-39.3",
+    "interest": "53.5",
+    "primary": "14.2",
+    "underlying": "-25.6",
+    "core": "27.9",
+    "interest_share": "0.101634"
+   },
+   "to": {
+    "balance": "-52.9",
+    "interest": "85.5",
+    "primary": "32.6",
+    "underlying": "-56.6",
+    "core": "28.9",
+    "interest_share": "0.135908"
+   },
+   "change": {
+    "balance": "-13.6",
+    "interest": "32",
+    "primary": "18.4",
+    "underlying": "-31",
+    "core": "1",
+    "interest_as_share_of_primary_gain": "1.73913"
+   }
+  },
+  {
+   "start": "2026-27",
+   "end": "2030-31",
+   "from": {
+    "balance": "-62.3",
+    "interest": "60.2",
+    "primary": "-2.1",
+    "underlying": "-62.6",
+    "core": "-2.4",
+    "interest_share": "0.11142"
+   },
+   "to": {
+    "balance": "-52.9",
+    "interest": "85.5",
+    "primary": "32.6",
+    "underlying": "-56.6",
+    "core": "28.9",
+    "interest_share": "0.135908"
+   },
+   "change": {
+    "balance": "9.4",
+    "interest": "25.3",
+    "primary": "34.7",
+    "underlying": "6",
+    "core": "31.3",
+    "interest_as_share_of_primary_gain": "0.729107"
+   }
+  },
+  {
+   "start": "2027-28",
+   "end": "2030-31",
+   "from": {
+    "balance": "-62.5",
+    "interest": "67.3",
+    "primary": "4.8",
+    "underlying": "-62.4",
+    "core": "4.9",
+    "interest_share": "0.119284"
+   },
+   "to": {
+    "balance": "-52.9",
+    "interest": "85.5",
+    "primary": "32.6",
+    "underlying": "-56.6",
+    "core": "28.9",
+    "interest_share": "0.135908"
+   },
+   "change": {
+    "balance": "9.6",
+    "interest": "18.2",
+    "primary": "27.8",
+    "underlying": "5.8",
+    "core": "24",
+    "interest_as_share_of_primary_gain": "0.654676"
+   }
+  }
+ ],
+ "share_of_revenue": {
+  "series": [
+   {
+    "year": "1983-84",
+    "kind": "actual",
+    "share": "0.313051"
+   },
+   {
+    "year": "1984-85",
+    "kind": "actual",
+    "share": "0.345658"
+   },
+   {
+    "year": "1985-86",
+    "kind": "actual",
+    "share": "0.355754"
+   },
+   {
+    "year": "1986-87",
+    "kind": "actual",
+    "share": "0.331058"
+   },
+   {
+    "year": "1987-88",
+    "kind": "actual",
+    "share": "0.321175"
+   },
+   {
+    "year": "1988-89",
+    "kind": "actual",
+    "share": "0.334108"
+   },
+   {
+    "year": "1989-90",
+    "kind": "actual",
+    "share": "0.355916"
+   },
+   {
+    "year": "1990-91",
+    "kind": "actual",
+    "share": "0.376271"
+   },
+   {
+    "year": "1991-92",
+    "kind": "actual",
+    "share": "0.347866"
+   },
+   {
+    "year": "1992-93",
+    "kind": "actual",
+    "share": "0.332021"
+   },
+   {
+    "year": "1993-94",
+    "kind": "actual",
+    "share": "0.323711"
+   },
+   {
+    "year": "1994-95",
+    "kind": "actual",
+    "share": "0.337829"
+   },
+   {
+    "year": "1995-96",
+    "kind": "actual",
+    "share": "0.35226"
+   },
+   {
+    "year": "1996-97",
+    "kind": "actual",
+    "share": "0.31544"
+   },
+   {
+    "year": "1997-98",
+    "kind": "actual",
+    "share": "0.268053"
+   },
+   {
+    "year": "1998-99",
+    "kind": "actual",
+    "share": "0.261618"
+   },
+   {
+    "year": "1999-00",
+    "kind": "actual",
+    "share": "0.24593"
+   },
+   {
+    "year": "2000-01",
+    "kind": "actual",
+    "share": "0.225841"
+   },
+   {
+    "year": "2001-02",
+    "kind": "actual",
+    "share": "0.215577"
+   },
+   {
+    "year": "2002-03",
+    "kind": "actual",
+    "share": "0.195571"
+   },
+   {
+    "year": "2003-04",
+    "kind": "actual",
+    "share": "0.178143"
+   },
+   {
+    "year": "2004-05",
+    "kind": "actual",
+    "share": "0.159254"
+   },
+   {
+    "year": "2005-06",
+    "kind": "actual",
+    "share": "0.150537"
+   },
+   {
+    "year": "2006-07",
+    "kind": "actual",
+    "share": "0.142389"
+   },
+   {
+    "year": "2007-08",
+    "kind": "actual",
+    "share": "0.13573"
+   },
+   {
+    "year": "2008-09",
+    "kind": "actual",
+    "share": "0.119135"
+   },
+   {
+    "year": "2009-10",
+    "kind": "actual",
+    "share": "0.120402"
+   },
+   {
+    "year": "2010-11",
+    "kind": "actual",
+    "share": "0.11958"
+   },
+   {
+    "year": "2011-12",
+    "kind": "actual",
+    "share": "0.117714"
+   },
+   {
+    "year": "2012-13",
+    "kind": "actual",
+    "share": "0.100362"
+   },
+   {
+    "year": "2013-14",
+    "kind": "actual",
+    "share": "0.091585"
+   },
+   {
+    "year": "2014-15",
+    "kind": "actual",
+    "share": "0.086483"
+   },
+   {
+    "year": "2015-16",
+    "kind": "actual",
+    "share": "0.074629"
+   },
+   {
+    "year": "2016-17",
+    "kind": "actual",
+    "share": "0.072995"
+   },
+   {
+    "year": "2017-18",
+    "kind": "actual",
+    "share": "0.070334"
+   },
+   {
+    "year": "2018-19",
+    "kind": "actual",
+    "share": "0.070032"
+   },
+   {
+    "year": "2019-20",
+    "kind": "actual",
+    "share": "0.073166"
+   },
+   {
+    "year": "2020-21",
+    "kind": "actual",
+    "share": "0.064333"
+   },
+   {
+    "year": "2021-22",
+    "kind": "actual",
+    "share": "0.059251"
+   },
+   {
+    "year": "2022-23",
+    "kind": "actual",
+    "share": "0.078057"
+   },
+   {
+    "year": "2023-24",
+    "kind": "actual",
+    "share": "0.102868"
+   },
+   {
+    "year": "2024-25",
+    "kind": "actual",
+    "share": "0.104531"
+   },
+   {
+    "year": "2025-26",
+    "kind": "actual",
+    "share": "0.101709"
+   },
+   {
+    "year": "2026-27",
+    "kind": "forecast",
+    "share": "0.11142"
+   },
+   {
+    "year": "2027-28",
+    "kind": "forecast",
+    "share": "0.119284"
+   },
+   {
+    "year": "2028-29",
+    "kind": "forecast",
+    "share": "0.126913"
+   },
+   {
+    "year": "2029-30",
+    "kind": "forecast",
+    "share": "0.129011"
+   },
+   {
+    "year": "2030-31",
+    "kind": "forecast",
+    "share": "0.135908"
+   }
+  ],
+  "peak": {
+   "year": "1990-91",
+   "kind": "actual",
+   "share": "0.376271"
+  },
+  "low": {
+   "year": "2021-22",
+   "kind": "actual",
+   "share": "0.059251"
+  },
+  "end": {
+   "year": "2030-31",
+   "kind": "forecast",
+   "share": "0.135908"
+  },
+  "share_of_fall_reversed": "0.241807"
+ },
+ "why_share_rises": {
+  "from_interest": "0.043521",
+  "from_revenue": "-0.019032"
+ },
+ "growth": {
+  "revenue": "0.038774",
+  "lines": [
+   {
+    "line": "Public debt charges",
+    "start": "60.2",
+    "end": "85.5",
+    "annual_growth": "0.091673"
+   },
+   {
+    "line": "Territorial Formula Financing",
+    "start": "5.8",
+    "end": "7.2",
+    "annual_growth": "0.055543"
+   },
+   {
+    "line": "Old Age Security program",
+    "start": "89.4",
+    "end": "109.5",
+    "annual_growth": "0.052008"
+   },
+   {
+    "line": "Canada Health Transfer",
+    "start": "57.4",
+    "end": "67.7",
+    "annual_growth": "0.042124"
+   },
+   {
+    "line": "Equalization",
+    "start": "27.2",
+    "end": "31.9",
+    "annual_growth": "0.040652"
+   },
+   {
+    "line": "Canada Child Benefit",
+    "start": "31.2",
+    "end": "35.7",
+    "annual_growth": "0.034257"
+   },
+   {
+    "line": "Employment Insurance benefits",
+    "start": "32.9",
+    "end": "35",
+    "annual_growth": "0.015589"
+   },
+   {
+    "line": "Other direct program expenses",
+    "start": "150",
+    "end": "159.5",
+    "annual_growth": "0.015471"
+   },
+   {
+    "line": "Other transfer payments",
+    "start": "122.4",
+    "end": "129.2",
+    "annual_growth": "0.013609"
+   },
+   {
+    "line": "Canada-wide early learning and child care",
+    "start": "10.3",
+    "end": "8.8",
+    "annual_growth": "-0.038584"
+   }
+  ]
+ },
+ "operating": {
+  "years": [
+   {
+    "year": "2025-26",
+    "reported": "-2",
+    "added_back": "6.3",
+    "without_add_back": "-8.2"
+   },
+   {
+    "year": "2026-27",
+    "reported": "-3.5",
+    "added_back": "9.9",
+    "without_add_back": "-13.4"
+   },
+   {
+    "year": "2027-28",
+    "reported": "11.2",
+    "added_back": "16.8",
+    "without_add_back": "-5.6"
+   },
+   {
+    "year": "2028-29",
+    "reported": "20.3",
+    "added_back": "16.9",
+    "without_add_back": "3.3"
+   },
+   {
+    "year": "2029-30",
+    "reported": "24.6",
+    "added_back": "14.9",
+    "without_add_back": "9.7"
+   },
+   {
+    "year": "2030-31",
+    "reported": "25.2",
+    "added_back": "14.2",
+    "without_add_back": "11"
+   }
+  ],
+  "first_surplus": {
+   "reported": "2027-28",
+   "without_add_back": "2028-29"
+  }
+ },
+ "rate_shock_100bp": {
+  "year_1": {
+   "revenues": "3.1",
+   "expenses": "7.2",
+   "balance": "-4.1"
+  },
+  "year_2": {
+   "revenues": "4.4",
+   "expenses": "10.0",
+   "balance": "-5.6"
+  },
+  "year_4": {
+   "revenues": "6.8",
+   "expenses": "14.7",
+   "balance": "-7.9"
+  }
+ }
+}
