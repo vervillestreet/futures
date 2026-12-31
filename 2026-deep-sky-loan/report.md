@@ -26,6 +26,8 @@ Source: Income Tax Act, sections 127.44, 211.92 and 220; Canada Revenue Agency; 
 
 Deep Sky, a Montréal company that builds plants to capture carbon dioxide from the air, said on December 9 that it had a green loan from National Bank. The release says that the financing “leverages” the federal tax credit for carbon capture. The company told The Logic that the loan gives it access to the value of the remaining credits on its Alpha plant in Innisfail, Alberta. It told The Canadian Press that the amount has eight figures.
 
+In September 2025 Deep Sky also announced a C$11 million credit facility for Alpha from Finalta Capital, which specializes in lending against refundable tax credits. How the two loans fit together isn’t public.
+
 The plant is small. It is built to capture 3,000 tonnes a year, and its first certified delivery, reported in June, was 14 tons. Sales on that scale could hardly repay C$10 million. A tax refund can.
 
 ## How the credit works
@@ -65,6 +67,7 @@ The amount, rate, term and security aren’t public. We don’t know whether the
 ## Sources
 
 - [National Bank of Canada, release](https://www.nbc.ca/about-us/news-media/press-release/2026/20261209-deepsky-green-loan.html), December 9, 2026. The Logic and The Canadian Press, December 9, 2026.
+- [Deep Sky, release on Finalta Capital](https://www.deepskyclimate.com/blog/deep-sky-secures-first-of-its-kind-financing-with-finalta-capital-to-advance-carbon-removal-in-canada), September 16, 2025.
 - Income Tax Act, sections 127.44, 211.92 and 220(6) and (7); S.C. 2026, c. 3.
 - Canada Revenue Agency, Carbon Capture, Utilization, and Storage Investment Tax Credit.
 - Environment and Climate Change Canada, release on Ontario, December 21, 2026.
