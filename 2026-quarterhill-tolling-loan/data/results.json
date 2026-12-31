@@ -1,0 +1,41 @@
+{
+  "trailing_ebitda_usd_m": 14.9,
+  "trailing_revenue_usd_m": 162.8,
+  "term_debt_usd_m": 105.4,
+  "debt_to_trailing_ebitda": 7.1,
+  "ebitda_needed_usd_m": {
+    "with_cash": 20.1,
+    "without_cash": 24.8
+  },
+  "gap_to_limit_usd_m": {
+    "with_cash": 5.2,
+    "without_cash": 9.9
+  },
+  "target_ebitda_usd_m": {
+    "low": 40.0,
+    "high": 60.0
+  },
+  "debt_to_target_ebitda": {
+    "low": 2.6,
+    "high": 1.8
+  },
+  "combined_margin_that_meets_limit_pct": {
+    "with_cash": 5.0,
+    "without_cash": 6.2
+  },
+  "acquired_revenue_usd_m": 237.0,
+  "price_to_acquired_revenue": 0.3,
+  "acquired_ebitda_needed_for_target_usd_m": {
+    "low": 25.0,
+    "high": 45.0
+  },
+  "acquired_margin_needed_for_target_pct": {
+    "low": 11.0,
+    "high": 19.0
+  },
+  "acquired_backlog_usd_m": 1581.0,
+  "largest_contingent_stake_usd_m": 8.6,
+  "one_point_of_interest_usd_m": 1.05,
+  "illustrative_interest_usd_m": 10.5,
+  "illustrative_interest_share_of_trailing_ebitda_pct": 71.0
+}

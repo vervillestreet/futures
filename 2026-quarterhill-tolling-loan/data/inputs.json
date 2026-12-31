@@ -1,0 +1,57 @@
+{
+  "adjusted_ebitda_usd_m": {
+    "2025-12": 4.387,
+    "2026-03": 2.039,
+    "2026-06": 4.614,
+    "2026-09": 3.9,
+    "source": "Quarterhill, MD&A for the first and second quarters of 2026 and release of November 10, 2026. Company's own measure, not defined by accounting standards."
+  },
+  "revenue_usd_m": {
+    "2025-12": 38.463,
+    "2026-03": 38.614,
+    "2026-06": 42.511,
+    "2026-09": 43.2,
+    "source": "Same documents"
+  },
+  "debt_usd_m": {
+    "term_loan_may_2026": 30.0,
+    "new_term_loan": 75.4,
+    "revolver_limit": 20.0,
+    "source": "Quarterhill, releases of May 12 and December 24, 2026. All figures in US dollars. The older loan has since been paid down by less than US$1 million."
+  },
+  "price_usd_m": {
+    "cash": 70.0,
+    "source": "Quarterhill, release, December 24, 2026"
+  },
+  "cash_usd_m": {
+    "value": 20.0,
+    "note": "Our estimate, rounded up: US$51.6 million on September 30, less C$57.5 million of debentures repaid on October 30, plus US$8.5 million from Wi-LAN. Fourth-quarter operations and closing costs are left out."
+  },
+  "leverage_limit": {
+    "value": 4.25,
+    "note": "Senior net debt to EBITDA, as of June 30, 2026. The limit falls over time. The December amendment may have changed it.",
+    "source": "Quarterhill, MD&A for the second quarter of 2026"
+  },
+  "combined_target": {
+    "revenue_usd_m": 400,
+    "margin_low": 0.1,
+    "margin_high": 0.15,
+    "note": "Company target: more than US$400 million a year after planned savings",
+    "source": "Quarterhill, release, December 24, 2026"
+  },
+  "backlog_usd_m": {
+    "combined": 2000,
+    "quarterhill_sep_30": 418.9,
+    "source": "Quarterhill, releases of November 10 and December 24, 2026"
+  },
+  "conduent_shares": {
+    "stake_pct_in_june": 7.0,
+    "value_usd_m_sep_30": 20.0,
+    "largest_contingent_stake_pct": 3.0,
+    "source": "Conduent, Form 10-Q for the third quarter of 2026, note 5; Quarterhill, release, December 24, 2026"
+  },
+  "illustrative_interest_rate": {
+    "value": 0.1,
+    "note": "Our assumption. The rate is a US benchmark plus a margin that the company has not published."
+  }
+}

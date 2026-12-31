@@ -1,0 +1,37 @@
+{
+  "assets_book_usd_m": {
+    "cash": 5.4,
+    "accounts_receivable": 60.7,
+    "deposits": 23.0,
+    "other_receivables": 13.5,
+    "fixed_assets": 11.1,
+    "prepaid_expenses": 2.0,
+    "other_assets": 2.0,
+    "source": "FTI Consulting Canada, Form 87, December 28, 2026. Cash as found by the receiver; the rest from unaudited statements as at October 31, 2026. The receiver has not checked them and gives no view on what they will fetch."
+  },
+  "bank_loan_dec_16": {
+    "cad": 3958427.91,
+    "usd": 28195559.75,
+    "source": "Petition to the Court, Royal Bank of Canada, Supreme Court of British Columbia, No. S269456, December 18, 2026, paragraph 26"
+  },
+  "claims_usd": {
+    "gofo_secured": 30983185,
+    "unsecured_total": 41795665,
+    "gofo_unsecured": 3361274,
+    "oakmount_note": 15000000,
+    "source": "FTI Consulting Canada, list of known creditors, December 28, 2026"
+  },
+  "exchange_rate": {
+    "cad_per_usd": 1.4378,
+    "source": "Exchange rate of December 10, 2026"
+  },
+  "fiscal_2025_usd_m": {
+    "revenue": 679.4,
+    "net_loss": 118,
+    "source": "Supply Chain Dive, December 29, 2026, from the preliminary prospectus. The loss is given as nearly $118 million."
+  },
+  "receivership_cost_usd_m": {
+    "value": 5.0,
+    "note": "Our assumption. No budget for the receivership is public. Interest and costs added to the secured loan, unpaid wages and other claims that rank ahead of ordinary creditors are left out."
+  }
+}

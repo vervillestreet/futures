@@ -1,0 +1,46 @@
+{
+  "shares_outstanding": {
+    "value": 41948772,
+    "as_of": "2026-11-10",
+    "source": "Tether International, early warning release, December 8, 2026, citing Dynacor's MD&A"
+  },
+  "limit": {
+    "value": 0.2,
+    "note": "Tether and its affiliate say that they will stay below 20%, the level that triggers the take-over bid rules and Dynacor's rights plan"
+  },
+  "offer_history": [
+    {
+      "date": "2026-11-23",
+      "tether_shares": 4100000,
+      "offer_maximum": 4289754,
+      "price_cad": 5.75
+    },
+    {
+      "date": "2026-12-08",
+      "tether_shares": 4242000,
+      "offer_maximum": 4147754,
+      "price_cad": 5.75
+    },
+    {
+      "date": "2026-12-22",
+      "tether_shares": 4448500,
+      "offer_maximum": 3941254,
+      "price_cad": 6.1
+    }
+  ],
+  "offer_history_source": "Releases of Tether International and TG Offtakes, December 8, 17 and 22, 2026. The November 23 holding is the December 8 one less the 142,000 shares bought since the offer.",
+  "tether_shares_dec_24": {
+    "value": 4464900,
+    "source": "MarketBeat, December 29, 2026, from insider filings"
+  },
+  "market_price_cad": {
+    "value": 5.88,
+    "as_of": "2026-12-29",
+    "source": "MarketBeat, December 29, 2026"
+  },
+  "june_2026_meeting": {
+    "votes_per_director": 24063301,
+    "options_against_pct": 42.65,
+    "source": "Dynacor, release, June 19, 2026. Votes for plus votes withheld."
+  }
+}

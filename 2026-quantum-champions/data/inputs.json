@@ -1,0 +1,27 @@
+{
+  "canada_cad_m": {
+    "phase_one_per_company": 23.0,
+    "phase_two_total": 200.0,
+    "companies": 4,
+    "phase_one_total": 92.0,
+    "source": "Innovation, Science and Economic Development Canada, releases of December 15, 2025, and December 21, 2026. Phase two is proposed, and up to four companies can qualify."
+  },
+  "darpa_usd_m": {
+    "stage_a": 1.0,
+    "stage_b": 15.0,
+    "stage_c": 300.0,
+    "source": "DARPA, Quantum Benchmarking Initiative, page current to October 8, 2026. Maximums per company."
+  },
+  "diraq_first_award_usd_m": {
+    "value": 51.0,
+    "source": "Diraq, release, October 7, 2026"
+  },
+  "xanadu_factory_cad_m": {
+    "value": 195.0,
+    "source": "Xanadu, release, August 28, 2026"
+  },
+  "exchange_rate": {
+    "cad_per_usd": 1.4378,
+    "source": "Exchange rate of December 10, 2026"
+  }
+}

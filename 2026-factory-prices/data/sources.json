@@ -1,0 +1,10 @@
+{
+  "producer_prices": {"table": "18-10-0265-01", "title": "Industrial product price index, by major product group, monthly", "release": "2026-12-17", "units": "Canada, January 2020 = 100",
+    "download_sha256": "25703d4e892f460f4d27f73f1af7e53b4e6d27851c782bf40448d4f3a3766556"},
+  "consumer_prices": {"table": "18-10-0004-01", "title": "Consumer Price Index, monthly, not seasonally adjusted", "release": "2026-12-14", "units": "Canada, 2002 = 100",
+    "download_sha256": "31f9f30aacca67a937faad2b7c63cdd69abd63722246832df97441802731613f"},
+  "basket_weight": {"table": "18-10-0007-01", "title": "Basket weights of the Consumer Price Index", "series": "Goods excluding food purchased from stores and energy, 2025 basket at link-month prices", "percent": 28.02,
+    "download_sha256": "b2c791bd46cd5ede1f224c420db438b2cc7550953527558f66532333bfc66bb2"},
+  "metals_weight": {"percent": 9.8, "low": 8.8, "high": 10.3,
+    "note": "Our estimate, from scripts/weights.py: the central figure is for January 2023 on, the range is over four starting dates. Statistics Canada's download doesn't include the weights."}
+}

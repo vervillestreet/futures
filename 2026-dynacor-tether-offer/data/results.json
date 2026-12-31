@@ -1,0 +1,50 @@
+{
+  "largest_holding_below_20pct": 8389754,
+  "offer_plus_holding": [
+    8389754,
+    8389754,
+    8389754
+  ],
+  "tether_share_now_pct": 10.6,
+  "offer_maximum_after_dec_24": 3924854,
+  "offer_cost_cad_m": 23.9,
+  "other_shares": 37483872,
+  "all_bought_up_to_pct_of_other_shares": 10.5,
+  "takeup": {
+    "5": {
+      "accepted_pct": 100.0,
+      "extra_cad_per_1000_shares": 220.0
+    },
+    "10": {
+      "accepted_pct": 100.0,
+      "extra_cad_per_1000_shares": 220.0
+    },
+    "25": {
+      "accepted_pct": 41.9,
+      "extra_cad_per_1000_shares": 92.0
+    },
+    "50": {
+      "accepted_pct": 20.9,
+      "extra_cad_per_1000_shares": 46.0
+    },
+    "75": {
+      "accepted_pct": 14.0,
+      "extra_cad_per_1000_shares": 31.0
+    },
+    "100": {
+      "accepted_pct": 10.5,
+      "extra_cad_per_1000_shares": 23.0
+    }
+  },
+  "premium_to_market_pct": 3.7,
+  "june_turnout_pct": 57.4,
+  "vote_share_at_june_turnout_pct": {
+    "now": 18.6,
+    "at_cap": 34.9
+  },
+  "turnout_below_which_cap_blocks_two_thirds_pct": 60.0,
+  "others_needed_to_win_a_majority_pct": {
+    "now": 38.6,
+    "at_cap": 23.2
+  }
+}

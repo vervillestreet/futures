@@ -121,6 +121,45 @@ Counter service gained, while full-service restaurants and bars lost ground.
 Read the [memo](2026-quebec-restaurant-sales/report.md) or the
 [project notes](2026-quebec-restaurant-sales/README.md) for the data and the code.
 
+### [2026-uniuni-receivership](2026-uniuni-receivership/)
+
+Royal Bank put the parcel carrier UniUni into receivership, and a competitor bought the
+loan four days later. Who gets paid, and at what recovery.
+
+Read the [memo](2026-uniuni-receivership/report.md) or the
+[project notes](2026-uniuni-receivership/README.md) for the data and the code.
+
+### [2026-quarterhill-tolling-loan](2026-quarterhill-tolling-loan/)
+
+Quarterhill borrowed US$75.4 million for a US$70 million purchase. What the tolling
+business it bought has to earn for the debt to fit.
+
+Read the [memo](2026-quarterhill-tolling-loan/report.md) or the
+[project notes](2026-quarterhill-tolling-loan/README.md) for the data and the code.
+
+### [2026-factory-prices](2026-factory-prices/)
+
+Factory prices are cooling because metals are, while other costs still rise. The record
+since 2000 suggests that this adds 0.1 to 0.5 points to inflation by spring.
+
+Read the [memo](2026-factory-prices/report.md) or the
+[project notes](2026-factory-prices/README.md) for the data and the code.
+
+### [2026-quantum-champions](2026-quantum-champions/)
+
+Ottawa proposes C$50 million on average for each of four quantum companies. A U.S.
+program that they can join pays up to US$300 million.
+
+Read the [memo](2026-quantum-champions/report.md) or the
+[project notes](2026-quantum-champions/README.md) for the data and the code.
+
+### [2026-dynacor-tether-offer](2026-dynacor-tether-offer/)
+
+Tether's offer for Dynacor stops one share short of 20%. What that stake is worth in votes.
+
+Read the [memo](2026-dynacor-tether-offer/report.md) or the
+[project notes](2026-dynacor-tether-offer/README.md) for the data and the code.
+
 ## Licence
 
 In the 2026 folders, the code is under the [MIT licence](licenses/MIT.txt), and
