@@ -1,0 +1,2563 @@
+{
+ "last_month": "2026-10",
+ "sales_last_12_months_cad_bn": {
+  "total": 20.1,
+  "full_service": 9.28,
+  "limited_service": 8.49,
+  "special": 1.58,
+  "drinking_places": 0.74
+ },
+ "sales_per_person_cad": {
+  "2001": 988,
+  "last_12_months": 2218
+ },
+ "since_2001": {
+  "menu_prices_pct": 124.2,
+  "all_consumer_prices_pct": 68.6,
+  "population_pct": 22.6,
+  "formats": {
+   "total": {
+    "sales_pct": 175.2,
+    "after_prices_pct": 22.7,
+    "after_prices_per_person_pct": 0.1,
+    "share_start_pct": 100.0,
+    "share_end_pct": 100.0
+   },
+   "full_service": {
+    "sales_pct": 142.2,
+    "after_prices_pct": 8.0,
+    "after_prices_per_person_pct": -11.9,
+    "share_start_pct": 52.5,
+    "share_end_pct": 46.2
+   },
+   "limited_service": {
+    "sales_pct": 289.1,
+    "after_prices_pct": 73.5,
+    "after_prices_per_person_pct": 41.5,
+    "share_start_pct": 29.9,
+    "share_end_pct": 42.3
+   },
+   "special": {
+    "sales_pct": 181.6,
+    "after_prices_pct": 25.6,
+    "after_prices_per_person_pct": 2.5,
+    "share_start_pct": 7.7,
+    "share_end_pct": 7.9
+   },
+   "drinking_places": {
+    "sales_pct": 2.0,
+    "after_prices_pct": -54.5,
+    "after_prices_per_person_pct": -62.9,
+    "share_start_pct": 10.0,
+    "share_end_pct": 3.7
+   }
+  }
+ },
+ "since_2019": {
+  "menu_prices_pct": 37.3,
+  "all_consumer_prices_pct": 26.0,
+  "population_pct": 7.2,
+  "formats": {
+   "total": {
+    "sales_pct": 36.6,
+    "after_prices_pct": -0.5,
+    "after_prices_per_person_pct": -7.2,
+    "share_start_pct": 100.0,
+    "share_end_pct": 100.0
+   },
+   "full_service": {
+    "sales_pct": 26.2,
+    "after_prices_pct": -8.1,
+    "after_prices_per_person_pct": -14.2,
+    "share_start_pct": 49.9,
+    "share_end_pct": 46.2
+   },
+   "limited_service": {
+    "sales_pct": 56.9,
+    "after_prices_pct": 14.3,
+    "after_prices_per_person_pct": 6.6,
+    "share_start_pct": 36.8,
+    "share_end_pct": 42.3
+   },
+   "special": {
+    "sales_pct": 35.5,
+    "after_prices_pct": -1.3,
+    "after_prices_per_person_pct": -7.9,
+    "share_start_pct": 7.9,
+    "share_end_pct": 7.9
+   },
+   "drinking_places": {
+    "sales_pct": -5.2,
+    "after_prices_pct": -31.0,
+    "after_prices_per_person_pct": -35.7,
+    "share_start_pct": 5.3,
+    "share_end_pct": 3.7
+   }
+  }
+ },
+ "last_year": {
+  "menu_prices_pct": 3.8,
+  "all_consumer_prices_pct": 3.1,
+  "population_pct": 0.3,
+  "formats": {
+   "total": {
+    "sales_pct": 5.1,
+    "after_prices_pct": 1.2,
+    "after_prices_per_person_pct": 0.9,
+    "share_start_pct": 100.0,
+    "share_end_pct": 100.0
+   },
+   "full_service": {
+    "sales_pct": 5.2,
+    "after_prices_pct": 1.3,
+    "after_prices_per_person_pct": 1.0,
+    "share_start_pct": 46.1,
+    "share_end_pct": 46.2
+   },
+   "limited_service": {
+    "sales_pct": 6.0,
+    "after_prices_pct": 2.1,
+    "after_prices_per_person_pct": 1.8,
+    "share_start_pct": 41.9,
+    "share_end_pct": 42.3
+   },
+   "special": {
+    "sales_pct": 0.6,
+    "after_prices_pct": -3.2,
+    "after_prices_per_person_pct": -3.4,
+    "share_start_pct": 8.2,
+    "share_end_pct": 7.9
+   },
+   "drinking_places": {
+    "sales_pct": 3.7,
+    "after_prices_pct": -0.1,
+    "after_prices_per_person_pct": -0.4,
+    "share_start_pct": 3.7,
+    "share_end_pct": 3.7
+   }
+  }
+ },
+ "third_quarter_change_from_a_year_earlier": {
+  "2022": {
+   "sales_pct": 15.7,
+   "after_prices_pct": 6.1
+  },
+  "2023": {
+   "sales_pct": 7.3,
+   "after_prices_pct": -0.6
+  },
+  "2024": {
+   "sales_pct": 2.6,
+   "after_prices_pct": 0.0
+  },
+  "2025": {
+   "sales_pct": 3.4,
+   "after_prices_pct": 0.4
+  },
+  "2026": {
+   "sales_pct": 6.0,
+   "after_prices_pct": 2.7
+  }
+ },
+ "full_service_per_person_if_drinks_are_a_fifth_of_sales_pct": -9.8,
+ "drinking_places_per_person_using_bar_alcohol_prices_pct": -58.0,
+ "peak_per_person": {
+  "month": "2020-02",
+  "index": 109.1,
+  "below_peak_pct": -8.2
+ },
+ "index_per_person": [
+  {
+   "month": "2001-12",
+   "total": 100.0,
+   "full_service": 100.0,
+   "limited_service": 100.0,
+   "special": 100.0,
+   "drinking_places": 100.0
+  },
+  {
+   "month": "2002-01",
+   "total": 100.2,
+   "full_service": 100.2,
+   "limited_service": 100.3,
+   "special": 99.7,
+   "drinking_places": 100.1
+  },
+  {
+   "month": "2002-02",
+   "total": 100.3,
+   "full_service": 100.3,
+   "limited_service": 100.6,
+   "special": 99.4,
+   "drinking_places": 100.1
+  },
+  {
+   "month": "2002-03",
+   "total": 100.5,
+   "full_service": 100.5,
+   "limited_service": 100.9,
+   "special": 99.1,
+   "drinking_places": 100.1
+  },
+  {
+   "month": "2002-04",
+   "total": 100.7,
+   "full_service": 100.7,
+   "limited_service": 101.3,
+   "special": 99.4,
+   "drinking_places": 99.8
+  },
+  {
+   "month": "2002-05",
+   "total": 100.9,
+   "full_service": 100.9,
+   "limited_service": 101.7,
+   "special": 98.8,
+   "drinking_places": 100.0
+  },
+  {
+   "month": "2002-06",
+   "total": 100.9,
+   "full_service": 101.0,
+   "limited_service": 101.6,
+   "special": 98.8,
+   "drinking_places": 99.7
+  },
+  {
+   "month": "2002-07",
+   "total": 100.9,
+   "full_service": 101.1,
+   "limited_service": 101.7,
+   "special": 98.5,
+   "drinking_places": 99.6
+  },
+  {
+   "month": "2002-08",
+   "total": 101.2,
+   "full_service": 101.5,
+   "limited_service": 101.8,
+   "special": 97.9,
+   "drinking_places": 99.7
+  },
+  {
+   "month": "2002-09",
+   "total": 101.4,
+   "full_service": 101.6,
+   "limited_service": 102.1,
+   "special": 99.8,
+   "drinking_places": 99.6
+  },
+  {
+   "month": "2002-10",
+   "total": 101.6,
+   "full_service": 101.9,
+   "limited_service": 102.3,
+   "special": 99.9,
+   "drinking_places": 99.4
+  },
+  {
+   "month": "2002-11",
+   "total": 101.7,
+   "full_service": 102.0,
+   "limited_service": 102.3,
+   "special": 101.1,
+   "drinking_places": 99.1
+  },
+  {
+   "month": "2002-12",
+   "total": 101.6,
+   "full_service": 101.8,
+   "limited_service": 102.3,
+   "special": 101.4,
+   "drinking_places": 98.1
+  },
+  {
+   "month": "2003-01",
+   "total": 101.5,
+   "full_service": 101.8,
+   "limited_service": 102.3,
+   "special": 101.5,
+   "drinking_places": 98.1
+  },
+  {
+   "month": "2003-02",
+   "total": 101.4,
+   "full_service": 101.7,
+   "limited_service": 102.1,
+   "special": 101.7,
+   "drinking_places": 97.7
+  },
+  {
+   "month": "2003-03",
+   "total": 101.2,
+   "full_service": 101.3,
+   "limited_service": 101.8,
+   "special": 102.7,
+   "drinking_places": 97.1
+  },
+  {
+   "month": "2003-04",
+   "total": 100.8,
+   "full_service": 101.1,
+   "limited_service": 101.0,
+   "special": 103.0,
+   "drinking_places": 96.9
+  },
+  {
+   "month": "2003-05",
+   "total": 100.9,
+   "full_service": 101.2,
+   "limited_service": 101.1,
+   "special": 104.3,
+   "drinking_places": 96.7
+  },
+  {
+   "month": "2003-06",
+   "total": 100.9,
+   "full_service": 101.1,
+   "limited_service": 101.1,
+   "special": 104.1,
+   "drinking_places": 96.4
+  },
+  {
+   "month": "2003-07",
+   "total": 100.8,
+   "full_service": 100.9,
+   "limited_service": 101.0,
+   "special": 104.6,
+   "drinking_places": 96.4
+  },
+  {
+   "month": "2003-08",
+   "total": 100.7,
+   "full_service": 100.7,
+   "limited_service": 100.9,
+   "special": 105.6,
+   "drinking_places": 96.0
+  },
+  {
+   "month": "2003-09",
+   "total": 100.4,
+   "full_service": 100.5,
+   "limited_service": 100.8,
+   "special": 105.0,
+   "drinking_places": 95.5
+  },
+  {
+   "month": "2003-10",
+   "total": 100.4,
+   "full_service": 100.4,
+   "limited_service": 100.8,
+   "special": 104.9,
+   "drinking_places": 95.4
+  },
+  {
+   "month": "2003-11",
+   "total": 100.1,
+   "full_service": 100.2,
+   "limited_service": 100.7,
+   "special": 104.6,
+   "drinking_places": 94.9
+  },
+  {
+   "month": "2003-12",
+   "total": 99.9,
+   "full_service": 99.8,
+   "limited_service": 100.6,
+   "special": 104.6,
+   "drinking_places": 94.6
+  },
+  {
+   "month": "2004-01",
+   "total": 99.7,
+   "full_service": 99.6,
+   "limited_service": 100.4,
+   "special": 104.4,
+   "drinking_places": 94.4
+  },
+  {
+   "month": "2004-02",
+   "total": 99.8,
+   "full_service": 99.6,
+   "limited_service": 100.5,
+   "special": 105.3,
+   "drinking_places": 94.4
+  },
+  {
+   "month": "2004-03",
+   "total": 99.7,
+   "full_service": 99.6,
+   "limited_service": 100.5,
+   "special": 105.6,
+   "drinking_places": 94.0
+  },
+  {
+   "month": "2004-04",
+   "total": 100.2,
+   "full_service": 100.1,
+   "limited_service": 101.2,
+   "special": 105.8,
+   "drinking_places": 93.8
+  },
+  {
+   "month": "2004-05",
+   "total": 99.9,
+   "full_service": 99.8,
+   "limited_service": 100.7,
+   "special": 106.1,
+   "drinking_places": 93.4
+  },
+  {
+   "month": "2004-06",
+   "total": 99.9,
+   "full_service": 99.9,
+   "limited_service": 100.3,
+   "special": 106.5,
+   "drinking_places": 93.6
+  },
+  {
+   "month": "2004-07",
+   "total": 100.0,
+   "full_service": 100.1,
+   "limited_service": 100.0,
+   "special": 107.2,
+   "drinking_places": 94.2
+  },
+  {
+   "month": "2004-08",
+   "total": 100.0,
+   "full_service": 99.9,
+   "limited_service": 100.2,
+   "special": 107.3,
+   "drinking_places": 93.6
+  },
+  {
+   "month": "2004-09",
+   "total": 100.1,
+   "full_service": 100.2,
+   "limited_service": 100.5,
+   "special": 107.1,
+   "drinking_places": 93.7
+  },
+  {
+   "month": "2004-10",
+   "total": 100.3,
+   "full_service": 100.3,
+   "limited_service": 100.6,
+   "special": 107.4,
+   "drinking_places": 93.6
+  },
+  {
+   "month": "2004-11",
+   "total": 100.4,
+   "full_service": 100.5,
+   "limited_service": 100.7,
+   "special": 107.2,
+   "drinking_places": 93.0
+  },
+  {
+   "month": "2004-12",
+   "total": 100.8,
+   "full_service": 101.2,
+   "limited_service": 100.8,
+   "special": 107.9,
+   "drinking_places": 93.2
+  },
+  {
+   "month": "2005-01",
+   "total": 101.1,
+   "full_service": 101.2,
+   "limited_service": 101.2,
+   "special": 110.0,
+   "drinking_places": 93.0
+  },
+  {
+   "month": "2005-02",
+   "total": 101.2,
+   "full_service": 101.4,
+   "limited_service": 101.1,
+   "special": 110.8,
+   "drinking_places": 93.1
+  },
+  {
+   "month": "2005-03",
+   "total": 101.4,
+   "full_service": 101.3,
+   "limited_service": 101.5,
+   "special": 109.7,
+   "drinking_places": 95.1
+  },
+  {
+   "month": "2005-04",
+   "total": 101.3,
+   "full_service": 100.9,
+   "limited_service": 101.7,
+   "special": 108.7,
+   "drinking_places": 96.5
+  },
+  {
+   "month": "2005-05",
+   "total": 101.4,
+   "full_service": 100.8,
+   "limited_service": 102.1,
+   "special": 108.4,
+   "drinking_places": 97.2
+  },
+  {
+   "month": "2005-06",
+   "total": 102.0,
+   "full_service": 101.6,
+   "limited_service": 102.4,
+   "special": 108.3,
+   "drinking_places": 97.9
+  },
+  {
+   "month": "2005-07",
+   "total": 102.1,
+   "full_service": 101.8,
+   "limited_service": 102.4,
+   "special": 108.4,
+   "drinking_places": 98.1
+  },
+  {
+   "month": "2005-08",
+   "total": 102.2,
+   "full_service": 101.8,
+   "limited_service": 102.3,
+   "special": 108.4,
+   "drinking_places": 98.9
+  },
+  {
+   "month": "2005-09",
+   "total": 102.2,
+   "full_service": 102.0,
+   "limited_service": 102.3,
+   "special": 107.8,
+   "drinking_places": 98.5
+  },
+  {
+   "month": "2005-10",
+   "total": 102.2,
+   "full_service": 102.2,
+   "limited_service": 101.9,
+   "special": 107.8,
+   "drinking_places": 99.0
+  },
+  {
+   "month": "2005-11",
+   "total": 102.4,
+   "full_service": 102.6,
+   "limited_service": 101.5,
+   "special": 107.9,
+   "drinking_places": 99.5
+  },
+  {
+   "month": "2005-12",
+   "total": 102.6,
+   "full_service": 103.2,
+   "limited_service": 101.1,
+   "special": 107.9,
+   "drinking_places": 99.6
+  },
+  {
+   "month": "2006-01",
+   "total": 102.9,
+   "full_service": 103.7,
+   "limited_service": 101.4,
+   "special": 107.5,
+   "drinking_places": 99.7
+  },
+  {
+   "month": "2006-02",
+   "total": 103.2,
+   "full_service": 104.2,
+   "limited_service": 101.4,
+   "special": 107.3,
+   "drinking_places": 99.6
+  },
+  {
+   "month": "2006-03",
+   "total": 103.3,
+   "full_service": 104.5,
+   "limited_service": 101.8,
+   "special": 107.6,
+   "drinking_places": 98.3
+  },
+  {
+   "month": "2006-04",
+   "total": 103.1,
+   "full_service": 104.4,
+   "limited_service": 101.5,
+   "special": 107.6,
+   "drinking_places": 97.8
+  },
+  {
+   "month": "2006-05",
+   "total": 103.0,
+   "full_service": 104.2,
+   "limited_service": 101.3,
+   "special": 107.8,
+   "drinking_places": 97.5
+  },
+  {
+   "month": "2006-06",
+   "total": 102.5,
+   "full_service": 103.3,
+   "limited_service": 101.4,
+   "special": 107.9,
+   "drinking_places": 96.9
+  },
+  {
+   "month": "2006-07",
+   "total": 101.9,
+   "full_service": 102.5,
+   "limited_service": 101.5,
+   "special": 107.7,
+   "drinking_places": 95.8
+  },
+  {
+   "month": "2006-08",
+   "total": 101.8,
+   "full_service": 102.4,
+   "limited_service": 101.9,
+   "special": 107.1,
+   "drinking_places": 94.6
+  },
+  {
+   "month": "2006-09",
+   "total": 101.6,
+   "full_service": 101.9,
+   "limited_service": 102.0,
+   "special": 106.9,
+   "drinking_places": 94.0
+  },
+  {
+   "month": "2006-10",
+   "total": 101.0,
+   "full_service": 100.9,
+   "limited_service": 102.3,
+   "special": 106.8,
+   "drinking_places": 93.1
+  },
+  {
+   "month": "2006-11",
+   "total": 100.6,
+   "full_service": 100.1,
+   "limited_service": 102.9,
+   "special": 106.7,
+   "drinking_places": 91.3
+  },
+  {
+   "month": "2006-12",
+   "total": 100.2,
+   "full_service": 99.2,
+   "limited_service": 103.6,
+   "special": 106.9,
+   "drinking_places": 90.3
+  },
+  {
+   "month": "2007-01",
+   "total": 99.6,
+   "full_service": 98.4,
+   "limited_service": 103.5,
+   "special": 106.6,
+   "drinking_places": 89.1
+  },
+  {
+   "month": "2007-02",
+   "total": 98.9,
+   "full_service": 97.3,
+   "limited_service": 103.4,
+   "special": 106.7,
+   "drinking_places": 88.1
+  },
+  {
+   "month": "2007-03",
+   "total": 98.6,
+   "full_service": 96.7,
+   "limited_service": 103.6,
+   "special": 106.6,
+   "drinking_places": 88.0
+  },
+  {
+   "month": "2007-04",
+   "total": 98.3,
+   "full_service": 96.1,
+   "limited_service": 103.8,
+   "special": 107.2,
+   "drinking_places": 87.0
+  },
+  {
+   "month": "2007-05",
+   "total": 98.4,
+   "full_service": 96.0,
+   "limited_service": 104.4,
+   "special": 107.5,
+   "drinking_places": 86.1
+  },
+  {
+   "month": "2007-06",
+   "total": 98.8,
+   "full_service": 96.5,
+   "limited_service": 104.9,
+   "special": 107.8,
+   "drinking_places": 85.6
+  },
+  {
+   "month": "2007-07",
+   "total": 98.9,
+   "full_service": 96.8,
+   "limited_service": 104.8,
+   "special": 108.0,
+   "drinking_places": 85.2
+  },
+  {
+   "month": "2007-08",
+   "total": 99.2,
+   "full_service": 96.9,
+   "limited_service": 105.2,
+   "special": 108.3,
+   "drinking_places": 85.9
+  },
+  {
+   "month": "2007-09",
+   "total": 99.5,
+   "full_service": 97.2,
+   "limited_service": 105.7,
+   "special": 109.0,
+   "drinking_places": 85.9
+  },
+  {
+   "month": "2007-10",
+   "total": 100.4,
+   "full_service": 98.2,
+   "limited_service": 106.5,
+   "special": 110.1,
+   "drinking_places": 85.8
+  },
+  {
+   "month": "2007-11",
+   "total": 100.8,
+   "full_service": 98.8,
+   "limited_service": 106.9,
+   "special": 110.7,
+   "drinking_places": 85.8
+  },
+  {
+   "month": "2007-12",
+   "total": 100.9,
+   "full_service": 98.9,
+   "limited_service": 107.0,
+   "special": 110.8,
+   "drinking_places": 85.3
+  },
+  {
+   "month": "2008-01",
+   "total": 101.3,
+   "full_service": 99.5,
+   "limited_service": 107.4,
+   "special": 110.2,
+   "drinking_places": 85.3
+  },
+  {
+   "month": "2008-02",
+   "total": 102.1,
+   "full_service": 100.6,
+   "limited_service": 108.0,
+   "special": 110.3,
+   "drinking_places": 85.9
+  },
+  {
+   "month": "2008-03",
+   "total": 102.1,
+   "full_service": 100.9,
+   "limited_service": 107.9,
+   "special": 109.8,
+   "drinking_places": 85.6
+  },
+  {
+   "month": "2008-04",
+   "total": 102.6,
+   "full_service": 101.4,
+   "limited_service": 108.6,
+   "special": 109.7,
+   "drinking_places": 85.7
+  },
+  {
+   "month": "2008-05",
+   "total": 103.0,
+   "full_service": 101.9,
+   "limited_service": 109.0,
+   "special": 109.6,
+   "drinking_places": 85.9
+  },
+  {
+   "month": "2008-06",
+   "total": 103.0,
+   "full_service": 101.7,
+   "limited_service": 109.2,
+   "special": 109.3,
+   "drinking_places": 85.9
+  },
+  {
+   "month": "2008-07",
+   "total": 103.3,
+   "full_service": 101.8,
+   "limited_service": 110.2,
+   "special": 108.8,
+   "drinking_places": 86.3
+  },
+  {
+   "month": "2008-08",
+   "total": 103.7,
+   "full_service": 102.2,
+   "limited_service": 110.8,
+   "special": 109.6,
+   "drinking_places": 85.9
+  },
+  {
+   "month": "2008-09",
+   "total": 103.5,
+   "full_service": 102.0,
+   "limited_service": 110.6,
+   "special": 109.6,
+   "drinking_places": 85.4
+  },
+  {
+   "month": "2008-10",
+   "total": 103.6,
+   "full_service": 102.0,
+   "limited_service": 111.0,
+   "special": 109.0,
+   "drinking_places": 85.7
+  },
+  {
+   "month": "2008-11",
+   "total": 103.7,
+   "full_service": 102.0,
+   "limited_service": 111.1,
+   "special": 109.0,
+   "drinking_places": 86.1
+  },
+  {
+   "month": "2008-12",
+   "total": 103.7,
+   "full_service": 102.1,
+   "limited_service": 111.2,
+   "special": 109.3,
+   "drinking_places": 85.8
+  },
+  {
+   "month": "2009-01",
+   "total": 103.6,
+   "full_service": 101.9,
+   "limited_service": 111.1,
+   "special": 109.5,
+   "drinking_places": 86.0
+  },
+  {
+   "month": "2009-02",
+   "total": 103.2,
+   "full_service": 101.4,
+   "limited_service": 111.0,
+   "special": 108.8,
+   "drinking_places": 85.7
+  },
+  {
+   "month": "2009-03",
+   "total": 103.3,
+   "full_service": 101.3,
+   "limited_service": 111.2,
+   "special": 109.0,
+   "drinking_places": 85.5
+  },
+  {
+   "month": "2009-04",
+   "total": 103.0,
+   "full_service": 100.9,
+   "limited_service": 111.1,
+   "special": 108.2,
+   "drinking_places": 85.3
+  },
+  {
+   "month": "2009-05",
+   "total": 102.7,
+   "full_service": 100.5,
+   "limited_service": 111.2,
+   "special": 107.5,
+   "drinking_places": 84.8
+  },
+  {
+   "month": "2009-06",
+   "total": 102.1,
+   "full_service": 99.6,
+   "limited_service": 111.2,
+   "special": 106.6,
+   "drinking_places": 84.4
+  },
+  {
+   "month": "2009-07",
+   "total": 101.8,
+   "full_service": 99.3,
+   "limited_service": 111.0,
+   "special": 105.8,
+   "drinking_places": 84.3
+  },
+  {
+   "month": "2009-08",
+   "total": 101.1,
+   "full_service": 98.4,
+   "limited_service": 110.7,
+   "special": 104.7,
+   "drinking_places": 83.8
+  },
+  {
+   "month": "2009-09",
+   "total": 101.1,
+   "full_service": 98.1,
+   "limited_service": 111.2,
+   "special": 103.9,
+   "drinking_places": 83.8
+  },
+  {
+   "month": "2009-10",
+   "total": 100.5,
+   "full_service": 97.4,
+   "limited_service": 111.0,
+   "special": 102.8,
+   "drinking_places": 83.6
+  },
+  {
+   "month": "2009-11",
+   "total": 99.9,
+   "full_service": 96.7,
+   "limited_service": 111.0,
+   "special": 101.8,
+   "drinking_places": 82.5
+  },
+  {
+   "month": "2009-12",
+   "total": 99.9,
+   "full_service": 96.7,
+   "limited_service": 111.0,
+   "special": 100.8,
+   "drinking_places": 82.2
+  },
+  {
+   "month": "2010-01",
+   "total": 99.9,
+   "full_service": 96.6,
+   "limited_service": 111.4,
+   "special": 100.5,
+   "drinking_places": 81.7
+  },
+  {
+   "month": "2010-02",
+   "total": 99.7,
+   "full_service": 96.3,
+   "limited_service": 111.7,
+   "special": 100.3,
+   "drinking_places": 81.0
+  },
+  {
+   "month": "2010-03",
+   "total": 99.8,
+   "full_service": 96.3,
+   "limited_service": 112.1,
+   "special": 100.3,
+   "drinking_places": 81.1
+  },
+  {
+   "month": "2010-04",
+   "total": 99.8,
+   "full_service": 96.2,
+   "limited_service": 112.5,
+   "special": 100.2,
+   "drinking_places": 81.1
+  },
+  {
+   "month": "2010-05",
+   "total": 99.7,
+   "full_service": 95.9,
+   "limited_service": 112.5,
+   "special": 100.2,
+   "drinking_places": 80.4
+  },
+  {
+   "month": "2010-06",
+   "total": 100.0,
+   "full_service": 96.3,
+   "limited_service": 112.9,
+   "special": 100.5,
+   "drinking_places": 80.3
+  },
+  {
+   "month": "2010-07",
+   "total": 100.0,
+   "full_service": 96.0,
+   "limited_service": 113.6,
+   "special": 101.1,
+   "drinking_places": 79.4
+  },
+  {
+   "month": "2010-08",
+   "total": 100.1,
+   "full_service": 96.1,
+   "limited_service": 114.0,
+   "special": 101.7,
+   "drinking_places": 78.6
+  },
+  {
+   "month": "2010-09",
+   "total": 100.2,
+   "full_service": 96.1,
+   "limited_service": 114.3,
+   "special": 102.0,
+   "drinking_places": 78.1
+  },
+  {
+   "month": "2010-10",
+   "total": 100.4,
+   "full_service": 96.4,
+   "limited_service": 114.5,
+   "special": 102.4,
+   "drinking_places": 77.7
+  },
+  {
+   "month": "2010-11",
+   "total": 100.6,
+   "full_service": 96.6,
+   "limited_service": 114.6,
+   "special": 102.9,
+   "drinking_places": 77.5
+  },
+  {
+   "month": "2010-12",
+   "total": 100.7,
+   "full_service": 96.7,
+   "limited_service": 115.0,
+   "special": 103.2,
+   "drinking_places": 76.9
+  },
+  {
+   "month": "2011-01",
+   "total": 100.5,
+   "full_service": 96.5,
+   "limited_service": 114.8,
+   "special": 103.0,
+   "drinking_places": 76.3
+  },
+  {
+   "month": "2011-02",
+   "total": 100.3,
+   "full_service": 96.2,
+   "limited_service": 114.8,
+   "special": 103.4,
+   "drinking_places": 75.7
+  },
+  {
+   "month": "2011-03",
+   "total": 100.0,
+   "full_service": 96.0,
+   "limited_service": 114.7,
+   "special": 103.2,
+   "drinking_places": 75.0
+  },
+  {
+   "month": "2011-04",
+   "total": 99.9,
+   "full_service": 96.0,
+   "limited_service": 114.5,
+   "special": 103.5,
+   "drinking_places": 74.0
+  },
+  {
+   "month": "2011-05",
+   "total": 99.6,
+   "full_service": 95.7,
+   "limited_service": 114.3,
+   "special": 103.2,
+   "drinking_places": 72.9
+  },
+  {
+   "month": "2011-06",
+   "total": 99.3,
+   "full_service": 95.4,
+   "limited_service": 114.3,
+   "special": 103.3,
+   "drinking_places": 71.9
+  },
+  {
+   "month": "2011-07",
+   "total": 99.3,
+   "full_service": 95.5,
+   "limited_service": 114.3,
+   "special": 103.3,
+   "drinking_places": 71.5
+  },
+  {
+   "month": "2011-08",
+   "total": 99.0,
+   "full_service": 95.3,
+   "limited_service": 114.1,
+   "special": 102.1,
+   "drinking_places": 70.8
+  },
+  {
+   "month": "2011-09",
+   "total": 98.9,
+   "full_service": 95.2,
+   "limited_service": 114.2,
+   "special": 101.8,
+   "drinking_places": 70.3
+  },
+  {
+   "month": "2011-10",
+   "total": 98.7,
+   "full_service": 94.9,
+   "limited_service": 114.3,
+   "special": 101.3,
+   "drinking_places": 69.8
+  },
+  {
+   "month": "2011-11",
+   "total": 98.8,
+   "full_service": 95.0,
+   "limited_service": 114.6,
+   "special": 101.1,
+   "drinking_places": 69.4
+  },
+  {
+   "month": "2011-12",
+   "total": 98.8,
+   "full_service": 94.9,
+   "limited_service": 114.8,
+   "special": 101.0,
+   "drinking_places": 69.2
+  },
+  {
+   "month": "2012-01",
+   "total": 98.7,
+   "full_service": 94.9,
+   "limited_service": 114.8,
+   "special": 100.6,
+   "drinking_places": 68.9
+  },
+  {
+   "month": "2012-02",
+   "total": 99.1,
+   "full_service": 95.3,
+   "limited_service": 115.3,
+   "special": 100.2,
+   "drinking_places": 69.3
+  },
+  {
+   "month": "2012-03",
+   "total": 99.5,
+   "full_service": 96.0,
+   "limited_service": 115.8,
+   "special": 99.6,
+   "drinking_places": 69.4
+  },
+  {
+   "month": "2012-04",
+   "total": 99.4,
+   "full_service": 96.1,
+   "limited_service": 115.6,
+   "special": 99.1,
+   "drinking_places": 68.7
+  },
+  {
+   "month": "2012-05",
+   "total": 99.7,
+   "full_service": 96.4,
+   "limited_service": 115.9,
+   "special": 99.0,
+   "drinking_places": 68.6
+  },
+  {
+   "month": "2012-06",
+   "total": 100.1,
+   "full_service": 97.0,
+   "limited_service": 116.1,
+   "special": 99.6,
+   "drinking_places": 68.9
+  },
+  {
+   "month": "2012-07",
+   "total": 99.9,
+   "full_service": 96.7,
+   "limited_service": 115.9,
+   "special": 99.9,
+   "drinking_places": 68.2
+  },
+  {
+   "month": "2012-08",
+   "total": 100.0,
+   "full_service": 96.8,
+   "limited_service": 116.1,
+   "special": 99.9,
+   "drinking_places": 68.3
+  },
+  {
+   "month": "2012-09",
+   "total": 99.9,
+   "full_service": 96.7,
+   "limited_service": 115.9,
+   "special": 100.3,
+   "drinking_places": 68.2
+  },
+  {
+   "month": "2012-10",
+   "total": 99.6,
+   "full_service": 96.2,
+   "limited_service": 115.8,
+   "special": 101.0,
+   "drinking_places": 67.8
+  },
+  {
+   "month": "2012-11",
+   "total": 99.6,
+   "full_service": 96.1,
+   "limited_service": 115.7,
+   "special": 101.4,
+   "drinking_places": 68.0
+  },
+  {
+   "month": "2012-12",
+   "total": 99.1,
+   "full_service": 95.5,
+   "limited_service": 115.3,
+   "special": 101.5,
+   "drinking_places": 67.7
+  },
+  {
+   "month": "2013-01",
+   "total": 99.1,
+   "full_service": 95.4,
+   "limited_service": 115.4,
+   "special": 102.0,
+   "drinking_places": 67.6
+  },
+  {
+   "month": "2013-02",
+   "total": 98.8,
+   "full_service": 95.1,
+   "limited_service": 115.2,
+   "special": 102.3,
+   "drinking_places": 66.9
+  },
+  {
+   "month": "2013-03",
+   "total": 98.8,
+   "full_service": 95.1,
+   "limited_service": 115.0,
+   "special": 102.7,
+   "drinking_places": 66.5
+  },
+  {
+   "month": "2013-04",
+   "total": 98.7,
+   "full_service": 94.8,
+   "limited_service": 115.0,
+   "special": 103.8,
+   "drinking_places": 66.1
+  },
+  {
+   "month": "2013-05",
+   "total": 98.9,
+   "full_service": 94.9,
+   "limited_service": 115.3,
+   "special": 104.5,
+   "drinking_places": 66.1
+  },
+  {
+   "month": "2013-06",
+   "total": 98.8,
+   "full_service": 94.8,
+   "limited_service": 115.4,
+   "special": 104.5,
+   "drinking_places": 65.3
+  },
+  {
+   "month": "2013-07",
+   "total": 98.8,
+   "full_service": 94.9,
+   "limited_service": 115.5,
+   "special": 105.0,
+   "drinking_places": 64.6
+  },
+  {
+   "month": "2013-08",
+   "total": 99.0,
+   "full_service": 95.1,
+   "limited_service": 115.7,
+   "special": 105.7,
+   "drinking_places": 64.4
+  },
+  {
+   "month": "2013-09",
+   "total": 98.8,
+   "full_service": 95.0,
+   "limited_service": 115.7,
+   "special": 105.2,
+   "drinking_places": 63.4
+  },
+  {
+   "month": "2013-10",
+   "total": 98.8,
+   "full_service": 95.1,
+   "limited_service": 115.9,
+   "special": 104.5,
+   "drinking_places": 62.7
+  },
+  {
+   "month": "2013-11",
+   "total": 98.9,
+   "full_service": 95.3,
+   "limited_service": 116.0,
+   "special": 104.4,
+   "drinking_places": 62.0
+  },
+  {
+   "month": "2013-12",
+   "total": 98.6,
+   "full_service": 95.0,
+   "limited_service": 115.9,
+   "special": 104.1,
+   "drinking_places": 61.0
+  },
+  {
+   "month": "2014-01",
+   "total": 98.6,
+   "full_service": 95.1,
+   "limited_service": 116.0,
+   "special": 104.0,
+   "drinking_places": 60.6
+  },
+  {
+   "month": "2014-02",
+   "total": 98.4,
+   "full_service": 94.8,
+   "limited_service": 116.1,
+   "special": 103.5,
+   "drinking_places": 60.1
+  },
+  {
+   "month": "2014-03",
+   "total": 97.8,
+   "full_service": 94.1,
+   "limited_service": 115.8,
+   "special": 103.6,
+   "drinking_places": 59.2
+  },
+  {
+   "month": "2014-04",
+   "total": 97.7,
+   "full_service": 93.9,
+   "limited_service": 115.9,
+   "special": 102.8,
+   "drinking_places": 59.0
+  },
+  {
+   "month": "2014-05",
+   "total": 97.5,
+   "full_service": 93.6,
+   "limited_service": 116.0,
+   "special": 102.3,
+   "drinking_places": 58.4
+  },
+  {
+   "month": "2014-06",
+   "total": 97.1,
+   "full_service": 93.1,
+   "limited_service": 115.9,
+   "special": 102.1,
+   "drinking_places": 57.8
+  },
+  {
+   "month": "2014-07",
+   "total": 96.9,
+   "full_service": 92.7,
+   "limited_service": 115.9,
+   "special": 101.9,
+   "drinking_places": 57.6
+  },
+  {
+   "month": "2014-08",
+   "total": 96.8,
+   "full_service": 92.6,
+   "limited_service": 115.9,
+   "special": 102.3,
+   "drinking_places": 56.9
+  },
+  {
+   "month": "2014-09",
+   "total": 96.6,
+   "full_service": 92.3,
+   "limited_service": 115.9,
+   "special": 102.4,
+   "drinking_places": 56.4
+  },
+  {
+   "month": "2014-10",
+   "total": 96.5,
+   "full_service": 92.2,
+   "limited_service": 116.1,
+   "special": 102.2,
+   "drinking_places": 56.1
+  },
+  {
+   "month": "2014-11",
+   "total": 96.2,
+   "full_service": 91.9,
+   "limited_service": 116.0,
+   "special": 101.7,
+   "drinking_places": 55.1
+  },
+  {
+   "month": "2014-12",
+   "total": 96.1,
+   "full_service": 91.9,
+   "limited_service": 116.1,
+   "special": 101.1,
+   "drinking_places": 54.4
+  },
+  {
+   "month": "2015-01",
+   "total": 95.9,
+   "full_service": 91.8,
+   "limited_service": 115.9,
+   "special": 101.2,
+   "drinking_places": 53.5
+  },
+  {
+   "month": "2015-02",
+   "total": 95.5,
+   "full_service": 91.3,
+   "limited_service": 115.7,
+   "special": 101.4,
+   "drinking_places": 52.6
+  },
+  {
+   "month": "2015-03",
+   "total": 95.2,
+   "full_service": 90.9,
+   "limited_service": 115.7,
+   "special": 101.4,
+   "drinking_places": 52.0
+  },
+  {
+   "month": "2015-04",
+   "total": 95.1,
+   "full_service": 90.6,
+   "limited_service": 115.9,
+   "special": 101.8,
+   "drinking_places": 51.5
+  },
+  {
+   "month": "2015-05",
+   "total": 95.2,
+   "full_service": 90.7,
+   "limited_service": 116.1,
+   "special": 102.1,
+   "drinking_places": 51.2
+  },
+  {
+   "month": "2015-06",
+   "total": 95.3,
+   "full_service": 90.7,
+   "limited_service": 116.2,
+   "special": 102.4,
+   "drinking_places": 51.2
+  },
+  {
+   "month": "2015-07",
+   "total": 95.5,
+   "full_service": 90.8,
+   "limited_service": 116.6,
+   "special": 102.4,
+   "drinking_places": 51.1
+  },
+  {
+   "month": "2015-08",
+   "total": 95.5,
+   "full_service": 90.6,
+   "limited_service": 117.1,
+   "special": 102.1,
+   "drinking_places": 51.1
+  },
+  {
+   "month": "2015-09",
+   "total": 95.8,
+   "full_service": 90.7,
+   "limited_service": 117.9,
+   "special": 102.6,
+   "drinking_places": 51.2
+  },
+  {
+   "month": "2015-10",
+   "total": 96.0,
+   "full_service": 90.7,
+   "limited_service": 118.4,
+   "special": 102.8,
+   "drinking_places": 51.3
+  },
+  {
+   "month": "2015-11",
+   "total": 96.1,
+   "full_service": 90.6,
+   "limited_service": 118.7,
+   "special": 102.7,
+   "drinking_places": 51.6
+  },
+  {
+   "month": "2015-12",
+   "total": 96.5,
+   "full_service": 90.9,
+   "limited_service": 119.4,
+   "special": 103.2,
+   "drinking_places": 52.1
+  },
+  {
+   "month": "2016-01",
+   "total": 97.0,
+   "full_service": 91.2,
+   "limited_service": 120.4,
+   "special": 103.3,
+   "drinking_places": 52.6
+  },
+  {
+   "month": "2016-02",
+   "total": 97.7,
+   "full_service": 91.8,
+   "limited_service": 121.6,
+   "special": 103.6,
+   "drinking_places": 53.2
+  },
+  {
+   "month": "2016-03",
+   "total": 98.4,
+   "full_service": 92.3,
+   "limited_service": 122.5,
+   "special": 104.0,
+   "drinking_places": 54.0
+  },
+  {
+   "month": "2016-04",
+   "total": 99.2,
+   "full_service": 93.0,
+   "limited_service": 123.5,
+   "special": 104.5,
+   "drinking_places": 54.9
+  },
+  {
+   "month": "2016-05",
+   "total": 99.3,
+   "full_service": 92.7,
+   "limited_service": 124.1,
+   "special": 104.4,
+   "drinking_places": 55.4
+  },
+  {
+   "month": "2016-06",
+   "total": 99.6,
+   "full_service": 92.8,
+   "limited_service": 124.9,
+   "special": 103.6,
+   "drinking_places": 56.1
+  },
+  {
+   "month": "2016-07",
+   "total": 100.2,
+   "full_service": 93.3,
+   "limited_service": 125.7,
+   "special": 103.9,
+   "drinking_places": 57.0
+  },
+  {
+   "month": "2016-08",
+   "total": 100.4,
+   "full_service": 93.4,
+   "limited_service": 126.1,
+   "special": 103.9,
+   "drinking_places": 57.4
+  },
+  {
+   "month": "2016-09",
+   "total": 100.9,
+   "full_service": 94.0,
+   "limited_service": 126.7,
+   "special": 103.3,
+   "drinking_places": 58.0
+  },
+  {
+   "month": "2016-10",
+   "total": 101.1,
+   "full_service": 94.2,
+   "limited_service": 127.1,
+   "special": 103.2,
+   "drinking_places": 58.3
+  },
+  {
+   "month": "2016-11",
+   "total": 101.5,
+   "full_service": 94.4,
+   "limited_service": 127.8,
+   "special": 103.2,
+   "drinking_places": 58.9
+  },
+  {
+   "month": "2016-12",
+   "total": 101.9,
+   "full_service": 94.7,
+   "limited_service": 128.4,
+   "special": 103.1,
+   "drinking_places": 59.5
+  },
+  {
+   "month": "2017-01",
+   "total": 101.9,
+   "full_service": 94.6,
+   "limited_service": 128.6,
+   "special": 102.9,
+   "drinking_places": 59.4
+  },
+  {
+   "month": "2017-02",
+   "total": 101.9,
+   "full_service": 94.6,
+   "limited_service": 128.7,
+   "special": 102.4,
+   "drinking_places": 59.4
+  },
+  {
+   "month": "2017-03",
+   "total": 102.0,
+   "full_service": 94.8,
+   "limited_service": 128.8,
+   "special": 102.1,
+   "drinking_places": 59.4
+  },
+  {
+   "month": "2017-04",
+   "total": 102.0,
+   "full_service": 94.9,
+   "limited_service": 128.9,
+   "special": 101.7,
+   "drinking_places": 59.3
+  },
+  {
+   "month": "2017-05",
+   "total": 102.3,
+   "full_service": 95.1,
+   "limited_service": 129.2,
+   "special": 102.0,
+   "drinking_places": 59.3
+  },
+  {
+   "month": "2017-06",
+   "total": 102.8,
+   "full_service": 95.7,
+   "limited_service": 129.7,
+   "special": 102.4,
+   "drinking_places": 59.4
+  },
+  {
+   "month": "2017-07",
+   "total": 103.0,
+   "full_service": 95.9,
+   "limited_service": 129.9,
+   "special": 102.5,
+   "drinking_places": 59.5
+  },
+  {
+   "month": "2017-08",
+   "total": 103.6,
+   "full_service": 96.6,
+   "limited_service": 130.5,
+   "special": 103.1,
+   "drinking_places": 59.9
+  },
+  {
+   "month": "2017-09",
+   "total": 104.0,
+   "full_service": 97.1,
+   "limited_service": 130.8,
+   "special": 103.4,
+   "drinking_places": 60.1
+  },
+  {
+   "month": "2017-10",
+   "total": 104.2,
+   "full_service": 97.4,
+   "limited_service": 131.1,
+   "special": 103.5,
+   "drinking_places": 60.1
+  },
+  {
+   "month": "2017-11",
+   "total": 104.5,
+   "full_service": 97.7,
+   "limited_service": 131.3,
+   "special": 103.9,
+   "drinking_places": 60.2
+  },
+  {
+   "month": "2017-12",
+   "total": 104.8,
+   "full_service": 98.1,
+   "limited_service": 131.4,
+   "special": 104.0,
+   "drinking_places": 60.3
+  },
+  {
+   "month": "2018-01",
+   "total": 104.8,
+   "full_service": 98.2,
+   "limited_service": 131.4,
+   "special": 103.8,
+   "drinking_places": 60.1
+  },
+  {
+   "month": "2018-02",
+   "total": 104.8,
+   "full_service": 98.3,
+   "limited_service": 131.5,
+   "special": 103.7,
+   "drinking_places": 60.2
+  },
+  {
+   "month": "2018-03",
+   "total": 105.2,
+   "full_service": 98.7,
+   "limited_service": 131.8,
+   "special": 103.3,
+   "drinking_places": 60.4
+  },
+  {
+   "month": "2018-04",
+   "total": 105.1,
+   "full_service": 98.8,
+   "limited_service": 131.6,
+   "special": 103.5,
+   "drinking_places": 60.1
+  },
+  {
+   "month": "2018-05",
+   "total": 105.3,
+   "full_service": 99.1,
+   "limited_service": 131.8,
+   "special": 103.6,
+   "drinking_places": 60.1
+  },
+  {
+   "month": "2018-06",
+   "total": 105.6,
+   "full_service": 99.4,
+   "limited_service": 131.9,
+   "special": 104.3,
+   "drinking_places": 60.1
+  },
+  {
+   "month": "2018-07",
+   "total": 105.7,
+   "full_service": 99.5,
+   "limited_service": 132.2,
+   "special": 104.7,
+   "drinking_places": 59.7
+  },
+  {
+   "month": "2018-08",
+   "total": 105.9,
+   "full_service": 99.7,
+   "limited_service": 132.6,
+   "special": 105.0,
+   "drinking_places": 59.5
+  },
+  {
+   "month": "2018-09",
+   "total": 106.0,
+   "full_service": 99.7,
+   "limited_service": 132.6,
+   "special": 105.3,
+   "drinking_places": 59.2
+  },
+  {
+   "month": "2018-10",
+   "total": 106.1,
+   "full_service": 99.9,
+   "limited_service": 132.7,
+   "special": 105.7,
+   "drinking_places": 59.1
+  },
+  {
+   "month": "2018-11",
+   "total": 106.2,
+   "full_service": 100.2,
+   "limited_service": 132.6,
+   "special": 106.2,
+   "drinking_places": 59.0
+  },
+  {
+   "month": "2018-12",
+   "total": 106.3,
+   "full_service": 100.4,
+   "limited_service": 132.5,
+   "special": 106.8,
+   "drinking_places": 58.7
+  },
+  {
+   "month": "2019-01",
+   "total": 106.5,
+   "full_service": 100.6,
+   "limited_service": 132.5,
+   "special": 107.2,
+   "drinking_places": 58.7
+  },
+  {
+   "month": "2019-02",
+   "total": 106.6,
+   "full_service": 100.7,
+   "limited_service": 132.6,
+   "special": 107.6,
+   "drinking_places": 58.5
+  },
+  {
+   "month": "2019-03",
+   "total": 106.7,
+   "full_service": 101.0,
+   "limited_service": 132.4,
+   "special": 108.3,
+   "drinking_places": 58.4
+  },
+  {
+   "month": "2019-04",
+   "total": 106.8,
+   "full_service": 101.2,
+   "limited_service": 132.5,
+   "special": 108.4,
+   "drinking_places": 58.2
+  },
+  {
+   "month": "2019-05",
+   "total": 107.1,
+   "full_service": 101.6,
+   "limited_service": 132.5,
+   "special": 109.0,
+   "drinking_places": 58.2
+  },
+  {
+   "month": "2019-06",
+   "total": 107.3,
+   "full_service": 102.0,
+   "limited_service": 132.5,
+   "special": 109.2,
+   "drinking_places": 58.2
+  },
+  {
+   "month": "2019-07",
+   "total": 107.3,
+   "full_service": 102.0,
+   "limited_service": 132.3,
+   "special": 109.5,
+   "drinking_places": 58.1
+  },
+  {
+   "month": "2019-08",
+   "total": 107.5,
+   "full_service": 102.4,
+   "limited_service": 132.3,
+   "special": 110.1,
+   "drinking_places": 58.1
+  },
+  {
+   "month": "2019-09",
+   "total": 107.6,
+   "full_service": 102.5,
+   "limited_service": 132.5,
+   "special": 110.6,
+   "drinking_places": 57.8
+  },
+  {
+   "month": "2019-10",
+   "total": 107.9,
+   "full_service": 102.7,
+   "limited_service": 132.8,
+   "special": 111.3,
+   "drinking_places": 57.7
+  },
+  {
+   "month": "2019-11",
+   "total": 108.3,
+   "full_service": 103.1,
+   "limited_service": 133.2,
+   "special": 112.0,
+   "drinking_places": 57.5
+  },
+  {
+   "month": "2019-12",
+   "total": 108.4,
+   "full_service": 103.3,
+   "limited_service": 133.4,
+   "special": 112.6,
+   "drinking_places": 57.0
+  },
+  {
+   "month": "2020-01",
+   "total": 108.8,
+   "full_service": 103.6,
+   "limited_service": 133.8,
+   "special": 113.6,
+   "drinking_places": 57.0
+  },
+  {
+   "month": "2020-02",
+   "total": 109.1,
+   "full_service": 104.1,
+   "limited_service": 134.1,
+   "special": 114.5,
+   "drinking_places": 56.9
+  },
+  {
+   "month": "2020-03",
+   "total": 105.6,
+   "full_service": 100.1,
+   "limited_service": 131.0,
+   "special": 111.3,
+   "drinking_places": 54.0
+  },
+  {
+   "month": "2020-04",
+   "total": 99.9,
+   "full_service": 93.9,
+   "limited_service": 126.0,
+   "special": 105.0,
+   "drinking_places": 49.4
+  },
+  {
+   "month": "2020-05",
+   "total": 94.6,
+   "full_service": 87.6,
+   "limited_service": 122.6,
+   "special": 98.1,
+   "drinking_places": 44.7
+  },
+  {
+   "month": "2020-06",
+   "total": 90.3,
+   "full_service": 82.2,
+   "limited_service": 120.6,
+   "special": 91.9,
+   "drinking_places": 40.7
+  },
+  {
+   "month": "2020-07",
+   "total": 87.9,
+   "full_service": 79.3,
+   "limited_service": 119.4,
+   "special": 87.8,
+   "drinking_places": 38.5
+  },
+  {
+   "month": "2020-08",
+   "total": 85.4,
+   "full_service": 76.6,
+   "limited_service": 117.9,
+   "special": 83.2,
+   "drinking_places": 36.2
+  },
+  {
+   "month": "2020-09",
+   "total": 83.4,
+   "full_service": 74.4,
+   "limited_service": 116.8,
+   "special": 78.1,
+   "drinking_places": 34.3
+  },
+  {
+   "month": "2020-10",
+   "total": 79.7,
+   "full_service": 69.8,
+   "limited_service": 115.1,
+   "special": 72.7,
+   "drinking_places": 30.9
+  },
+  {
+   "month": "2020-11",
+   "total": 75.9,
+   "full_service": 65.0,
+   "limited_service": 113.6,
+   "special": 67.1,
+   "drinking_places": 27.3
+  },
+  {
+   "month": "2020-12",
+   "total": 71.8,
+   "full_service": 59.6,
+   "limited_service": 112.0,
+   "special": 61.9,
+   "drinking_places": 23.6
+  },
+  {
+   "month": "2021-01",
+   "total": 68.2,
+   "full_service": 55.2,
+   "limited_service": 110.0,
+   "special": 57.4,
+   "drinking_places": 20.0
+  },
+  {
+   "month": "2021-02",
+   "total": 64.9,
+   "full_service": 50.9,
+   "limited_service": 108.6,
+   "special": 53.2,
+   "drinking_places": 16.6
+  },
+  {
+   "month": "2021-03",
+   "total": 65.2,
+   "full_service": 50.5,
+   "limited_service": 110.9,
+   "special": 52.9,
+   "drinking_places": 15.3
+  },
+  {
+   "month": "2021-04",
+   "total": 67.8,
+   "full_service": 52.4,
+   "limited_service": 115.4,
+   "special": 55.2,
+   "drinking_places": 15.9
+  },
+  {
+   "month": "2021-05",
+   "total": 69.5,
+   "full_service": 53.6,
+   "limited_service": 118.1,
+   "special": 57.2,
+   "drinking_places": 16.5
+  },
+  {
+   "month": "2021-06",
+   "total": 71.9,
+   "full_service": 56.7,
+   "limited_service": 119.8,
+   "special": 59.5,
+   "drinking_places": 18.0
+  },
+  {
+   "month": "2021-07",
+   "total": 73.7,
+   "full_service": 58.9,
+   "limited_service": 121.2,
+   "special": 60.7,
+   "drinking_places": 19.0
+  },
+  {
+   "month": "2021-08",
+   "total": 75.1,
+   "full_service": 60.3,
+   "limited_service": 122.5,
+   "special": 62.7,
+   "drinking_places": 20.0
+  },
+  {
+   "month": "2021-09",
+   "total": 75.9,
+   "full_service": 61.0,
+   "limited_service": 123.5,
+   "special": 65.3,
+   "drinking_places": 20.3
+  },
+  {
+   "month": "2021-10",
+   "total": 78.5,
+   "full_service": 64.4,
+   "limited_service": 125.0,
+   "special": 67.5,
+   "drinking_places": 22.2
+  },
+  {
+   "month": "2021-11",
+   "total": 81.0,
+   "full_service": 67.7,
+   "limited_service": 126.0,
+   "special": 70.0,
+   "drinking_places": 24.5
+  },
+  {
+   "month": "2021-12",
+   "total": 83.5,
+   "full_service": null,
+   "limited_service": 127.4,
+   "special": 72.0,
+   "drinking_places": 26.3
+  },
+  {
+   "month": "2022-01",
+   "total": 84.0,
+   "full_service": null,
+   "limited_service": 128.6,
+   "special": 73.1,
+   "drinking_places": 26.5
+  },
+  {
+   "month": "2022-02",
+   "total": 85.9,
+   "full_service": null,
+   "limited_service": 129.6,
+   "special": 74.3,
+   "drinking_places": 27.5
+  },
+  {
+   "month": "2022-03",
+   "total": 88.1,
+   "full_service": null,
+   "limited_service": 130.5,
+   "special": 76.3,
+   "drinking_places": 30.0
+  },
+  {
+   "month": "2022-04",
+   "total": 90.8,
+   "full_service": null,
+   "limited_service": 131.4,
+   "special": 78.6,
+   "drinking_places": 33.3
+  },
+  {
+   "month": "2022-05",
+   "total": 93.9,
+   "full_service": null,
+   "limited_service": 132.7,
+   "special": 81.8,
+   "drinking_places": 36.3
+  },
+  {
+   "month": "2022-06",
+   "total": 95.3,
+   "full_service": null,
+   "limited_service": 133.4,
+   "special": 85.7,
+   "drinking_places": 37.8
+  },
+  {
+   "month": "2022-07",
+   "total": 95.6,
+   "full_service": null,
+   "limited_service": 133.5,
+   "special": 88.0,
+   "drinking_places": 38.3
+  },
+  {
+   "month": "2022-08",
+   "total": 95.7,
+   "full_service": null,
+   "limited_service": 133.4,
+   "special": 89.4,
+   "drinking_places": 38.5
+  },
+  {
+   "month": "2022-09",
+   "total": 96.6,
+   "full_service": null,
+   "limited_service": 133.7,
+   "special": 91.7,
+   "drinking_places": 39.3
+  },
+  {
+   "month": "2022-10",
+   "total": 97.0,
+   "full_service": null,
+   "limited_service": 133.9,
+   "special": 93.6,
+   "drinking_places": 39.9
+  },
+  {
+   "month": "2022-11",
+   "total": 97.4,
+   "full_service": null,
+   "limited_service": 134.1,
+   "special": 94.9,
+   "drinking_places": 40.2
+  },
+  {
+   "month": "2022-12",
+   "total": 98.6,
+   "full_service": 89.1,
+   "limited_service": 134.7,
+   "special": 97.0,
+   "drinking_places": 41.5
+  },
+  {
+   "month": "2023-01",
+   "total": 101.0,
+   "full_service": 92.4,
+   "limited_service": 135.8,
+   "special": 99.0,
+   "drinking_places": 43.8
+  },
+  {
+   "month": "2023-02",
+   "total": 101.9,
+   "full_service": 93.1,
+   "limited_service": 136.4,
+   "special": 100.6,
+   "drinking_places": 45.2
+  },
+  {
+   "month": "2023-03",
+   "total": 102.2,
+   "full_service": 93.3,
+   "limited_service": 136.9,
+   "special": 101.5,
+   "drinking_places": 45.5
+  },
+  {
+   "month": "2023-04",
+   "total": 102.3,
+   "full_service": 93.2,
+   "limited_service": 137.2,
+   "special": 102.4,
+   "drinking_places": 44.9
+  },
+  {
+   "month": "2023-05",
+   "total": 102.1,
+   "full_service": 92.8,
+   "limited_service": 137.3,
+   "special": 102.8,
+   "drinking_places": 44.5
+  },
+  {
+   "month": "2023-06",
+   "total": 101.9,
+   "full_service": 92.5,
+   "limited_service": 137.5,
+   "special": 102.7,
+   "drinking_places": 44.3
+  },
+  {
+   "month": "2023-07",
+   "total": 101.7,
+   "full_service": 92.0,
+   "limited_service": 137.8,
+   "special": 102.5,
+   "drinking_places": 43.9
+  },
+  {
+   "month": "2023-08",
+   "total": 101.5,
+   "full_service": 91.6,
+   "limited_service": 138.0,
+   "special": 102.9,
+   "drinking_places": 43.6
+  },
+  {
+   "month": "2023-09",
+   "total": 101.3,
+   "full_service": 91.1,
+   "limited_service": 138.2,
+   "special": 102.8,
+   "drinking_places": 43.2
+  },
+  {
+   "month": "2023-10",
+   "total": 101.0,
+   "full_service": 90.6,
+   "limited_service": 138.3,
+   "special": 103.1,
+   "drinking_places": 42.8
+  },
+  {
+   "month": "2023-11",
+   "total": 101.0,
+   "full_service": 90.3,
+   "limited_service": 138.6,
+   "special": 103.6,
+   "drinking_places": 42.5
+  },
+  {
+   "month": "2023-12",
+   "total": 100.8,
+   "full_service": 90.0,
+   "limited_service": 138.5,
+   "special": 103.3,
+   "drinking_places": 42.2
+  },
+  {
+   "month": "2024-01",
+   "total": 100.3,
+   "full_service": 89.4,
+   "limited_service": 138.3,
+   "special": 103.3,
+   "drinking_places": 41.9
+  },
+  {
+   "month": "2024-02",
+   "total": 100.2,
+   "full_service": 89.1,
+   "limited_service": 138.4,
+   "special": 103.2,
+   "drinking_places": 41.9
+  },
+  {
+   "month": "2024-03",
+   "total": 99.9,
+   "full_service": 88.7,
+   "limited_service": 138.2,
+   "special": 102.8,
+   "drinking_places": 41.5
+  },
+  {
+   "month": "2024-04",
+   "total": 99.4,
+   "full_service": 88.0,
+   "limited_service": 138.0,
+   "special": 103.2,
+   "drinking_places": 41.1
+  },
+  {
+   "month": "2024-05",
+   "total": 99.4,
+   "full_service": 87.7,
+   "limited_service": 138.0,
+   "special": 104.2,
+   "drinking_places": 41.0
+  },
+  {
+   "month": "2024-06",
+   "total": 99.1,
+   "full_service": 87.4,
+   "limited_service": 137.9,
+   "special": 103.8,
+   "drinking_places": 40.6
+  },
+  {
+   "month": "2024-07",
+   "total": 98.8,
+   "full_service": 86.9,
+   "limited_service": 137.9,
+   "special": 104.2,
+   "drinking_places": 39.9
+  },
+  {
+   "month": "2024-08",
+   "total": 98.8,
+   "full_service": 86.8,
+   "limited_service": 138.2,
+   "special": 104.0,
+   "drinking_places": 39.7
+  },
+  {
+   "month": "2024-09",
+   "total": 98.6,
+   "full_service": 86.4,
+   "limited_service": 138.3,
+   "special": 104.3,
+   "drinking_places": 39.5
+  },
+  {
+   "month": "2024-10",
+   "total": 98.8,
+   "full_service": 86.4,
+   "limited_service": 138.9,
+   "special": 104.7,
+   "drinking_places": 39.4
+  },
+  {
+   "month": "2024-11",
+   "total": 99.1,
+   "full_service": 86.6,
+   "limited_service": 139.3,
+   "special": 105.2,
+   "drinking_places": 39.4
+  },
+  {
+   "month": "2024-12",
+   "total": 99.1,
+   "full_service": 86.4,
+   "limited_service": 139.6,
+   "special": 105.6,
+   "drinking_places": 39.1
+  },
+  {
+   "month": "2025-01",
+   "total": 99.6,
+   "full_service": 86.9,
+   "limited_service": 140.3,
+   "special": 106.3,
+   "drinking_places": 39.0
+  },
+  {
+   "month": "2025-02",
+   "total": 99.3,
+   "full_service": 86.6,
+   "limited_service": 139.9,
+   "special": 106.2,
+   "drinking_places": 38.7
+  },
+  {
+   "month": "2025-03",
+   "total": 98.9,
+   "full_service": 86.3,
+   "limited_service": 139.3,
+   "special": 106.5,
+   "drinking_places": 38.4
+  },
+  {
+   "month": "2025-04",
+   "total": 99.0,
+   "full_service": 86.4,
+   "limited_service": 139.6,
+   "special": 106.3,
+   "drinking_places": 38.3
+  },
+  {
+   "month": "2025-05",
+   "total": 99.2,
+   "full_service": 86.8,
+   "limited_service": 139.6,
+   "special": 106.1,
+   "drinking_places": 38.3
+  },
+  {
+   "month": "2025-06",
+   "total": 99.1,
+   "full_service": 86.7,
+   "limited_service": 139.5,
+   "special": 106.5,
+   "drinking_places": 38.0
+  },
+  {
+   "month": "2025-07",
+   "total": 99.3,
+   "full_service": 86.9,
+   "limited_service": 139.5,
+   "special": 106.3,
+   "drinking_places": 38.0
+  },
+  {
+   "month": "2025-08",
+   "total": 99.4,
+   "full_service": 87.1,
+   "limited_service": 139.4,
+   "special": 106.5,
+   "drinking_places": 37.9
+  },
+  {
+   "month": "2025-09",
+   "total": 99.1,
+   "full_service": 86.9,
+   "limited_service": 139.1,
+   "special": 106.0,
+   "drinking_places": 37.5
+  },
+  {
+   "month": "2025-10",
+   "total": 99.2,
+   "full_service": 87.2,
+   "limited_service": 139.0,
+   "special": 106.1,
+   "drinking_places": 37.3
+  },
+  {
+   "month": "2025-11",
+   "total": 98.9,
+   "full_service": 87.0,
+   "limited_service": 138.7,
+   "special": 105.8,
+   "drinking_places": 36.9
+  },
+  {
+   "month": "2025-12",
+   "total": 98.6,
+   "full_service": 86.8,
+   "limited_service": 138.3,
+   "special": 105.1,
+   "drinking_places": 36.5
+  },
+  {
+   "month": "2026-01",
+   "total": 98.5,
+   "full_service": 86.8,
+   "limited_service": 138.0,
+   "special": 104.8,
+   "drinking_places": 36.5
+  },
+  {
+   "month": "2026-02",
+   "total": 98.6,
+   "full_service": 87.0,
+   "limited_service": 138.1,
+   "special": 104.7,
+   "drinking_places": 36.5
+  },
+  {
+   "month": "2026-03",
+   "total": 98.7,
+   "full_service": 87.1,
+   "limited_service": 138.4,
+   "special": 104.1,
+   "drinking_places": 36.4
+  },
+  {
+   "month": "2026-04",
+   "total": 98.9,
+   "full_service": 87.3,
+   "limited_service": 138.7,
+   "special": 104.0,
+   "drinking_places": 36.5
+  },
+  {
+   "month": "2026-05",
+   "total": 99.0,
+   "full_service": 87.4,
+   "limited_service": 139.0,
+   "special": 103.6,
+   "drinking_places": 36.6
+  },
+  {
+   "month": "2026-06",
+   "total": 99.1,
+   "full_service": 87.4,
+   "limited_service": 139.5,
+   "special": 103.0,
+   "drinking_places": 36.5
+  },
+  {
+   "month": "2026-07",
+   "total": 99.5,
+   "full_service": 87.8,
+   "limited_service": 140.1,
+   "special": 103.0,
+   "drinking_places": 36.7
+  },
+  {
+   "month": "2026-08",
+   "total": 99.5,
+   "full_service": 87.7,
+   "limited_service": 140.4,
+   "special": 102.9,
+   "drinking_places": 36.6
+  },
+  {
+   "month": "2026-09",
+   "total": 99.8,
+   "full_service": 87.9,
+   "limited_service": 140.9,
+   "special": 102.8,
+   "drinking_places": 36.8
+  },
+  {
+   "month": "2026-10",
+   "total": 100.1,
+   "full_service": 88.1,
+   "limited_service": 141.5,
+   "special": 102.5,
+   "drinking_places": 37.1
+  }
+ ]
+}

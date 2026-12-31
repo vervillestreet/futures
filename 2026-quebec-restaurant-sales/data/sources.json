@@ -1,0 +1,9 @@
+{
+  "receipts": {"table": "21-10-0019-01", "title": "Monthly survey of food services and drinking places", "release": "2026-12-23", "units": "C$ thousands, not seasonally adjusted, sales taxes excluded",
+    "download_sha256": "45f247e2c81f6f434a5e4966a44353e4febe017262e0685ee4361daed4aeba7f"},
+  "prices": {"table": "18-10-0004-01", "title": "Consumer Price Index, monthly, not seasonally adjusted", "release": "2026-12-14", "units": "Québec, 2002 = 100",
+    "download_sha256": "31f9f30aacca67a937faad2b7c63cdd69abd63722246832df97441802731613f"},
+  "population": {"table": "17-10-0009-01", "title": "Population estimates, quarterly", "release": "2026-12-16", "units": "Persons, Québec, first day of the quarter",
+    "download_sha256": "28a96ac61f51eb00785a59221075218b7e9d56cc623fa15c2749c90d844f8227"},
+  "gap": "Statistics Canada rated full-service receipts for December 2021 too unreliable to publish, so 12-month totals that need that month are left out."
+}

@@ -1,0 +1,41 @@
+{
+  "source": "Canada Gazette, Part I, June 27, 2026, proposed Consumer-Driven Banking Regulations, Regulatory Impact Analysis Statement (2025 dollars, 7% discount rate, 2027 to 2036)",
+  "population_15_plus_m": 33.4,
+  "participation": 0.27,
+  "discount_rate": 0.07,
+  "years": 10,
+  "benefits": {
+    "Small-business bookkeeping": {"first_year": 701003160, "final_year": 837763667, "present_value": 5332181230},
+    "Cheaper phone and internet plans": {"first_year": 502840409, "final_year": 600940836, "present_value": 3824856066},
+    "Wider access to credit": {"first_year": 273282386, "final_year": 326597748, "present_value": 2078722737},
+    "Unused subscriptions cancelled": {"first_year": 146367195, "final_year": 174922347, "present_value": 1113342216},
+    "Better savings rates": {"first_year": 106090579, "final_year": 126788063, "present_value": 806978097}
+  },
+  "total_benefits": {"first_year": 1729583729, "final_year": 2067012661, "present_value": 13156080347},
+  "total_costs_present_value": 457670687,
+  "stated_inputs": {
+    "small_businesses": 293731,
+    "hours_saved_per_year": 52,
+    "value_per_hour": 35.60,
+    "credit_benefit_per_person": 212.64,
+    "credit_share_of_users": 0.14,
+    "savings_benefit_per_person": 57.78,
+    "savings_share_of_users": 0.20,
+    "mobile_saving": 119.65,
+    "mobile_share_of_users": 0.19,
+    "broadband_saving": 78.15,
+    "broadband_share_of_users": 0.415,
+    "subscription_saving": 28.42,
+    "subscription_share_of_users": 0.561
+  },
+  "entry": {"application_fee": 2500, "average_annual_cost_small_business": 89133, "small_businesses_affected": 578, "businesses_affected": 680},
+  "united_kingdom": {
+    "launch": "2018-01-13",
+    "users_m": 16,
+    "users_as_of": "2026-01-13",
+    "population_15_plus_m": 57.5,
+    "years_to_reach": 8,
+    "source": "TechRepublic, January 13, 2026, for the users; the Regulatory Impact Analysis Statement for the population",
+    "note": "The user count includes small businesses and counts a person once for each service used, so it overstates the share of people."
+  }
+}

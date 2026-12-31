@@ -1,0 +1,43 @@
+{
+  "present_value_rebuilt_bn": 13.16,
+  "present_value_at_uk_pace_bn": 8.0,
+  "first_year_present_value_bn": 1.62,
+  "share_of_benefits_pct": {
+    "Small-business bookkeeping": 41,
+    "Cheaper phone and internet plans": 29,
+    "Wider access to credit": 16,
+    "Unused subscriptions cancelled": 8,
+    "Better savings rates": 6
+  },
+  "first_year_m": {
+    "Small-business bookkeeping": {
+      "published": 701,
+      "rebuilt": 544,
+      "published_over_rebuilt": 1.29
+    },
+    "Cheaper phone and internet plans": {
+      "published": 503,
+      "rebuilt": 497,
+      "published_over_rebuilt": 1.01
+    },
+    "Wider access to credit": {
+      "published": 273,
+      "rebuilt": 268,
+      "published_over_rebuilt": 1.02
+    },
+    "Unused subscriptions cancelled": {
+      "published": 146,
+      "rebuilt": 144,
+      "published_over_rebuilt": 1.02
+    },
+    "Better savings rates": {
+      "published": 106,
+      "rebuilt": 104,
+      "published_over_rebuilt": 1.02
+    }
+  },
+  "small_business_gap_m": 157,
+  "uk_users_share_pct": 28,
+  "annual_cost_over_application_fee": 36,
+  "benefit_cost_ratio_published": 29
+}

@@ -1,0 +1,21 @@
+{
+  "credit_ceiling_on_project_cad_m": {
+    "full_rate": 34.8,
+    "without_labour_conditions": 29.0
+  },
+  "spending_behind_10m_of_credit_cad_m": {
+    "full_rate": 16.7,
+    "without_labour_conditions": 20.0
+  },
+  "share_of_credit_lost_without_labour_conditions_pct": 16.7,
+  "interest_on_10m_while_waiting_cad_m": 0.74,
+  "interest_share_of_credit_pct": 7.4,
+  "grant_cad_m": 57.5,
+  "own_cash_per_100_of_equipment": {
+    "no_loan": 100.0,
+    "full_rate_loan_80pct": 52.0,
+    "full_rate_loan_100pct": 40.0,
+    "low_rate_loan_80pct": 60.0,
+    "low_rate_loan_100pct": 50.0
+  }
+}

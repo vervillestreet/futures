@@ -1,0 +1,34 @@
+{
+  "credit_rates": {
+    "full": 0.60,
+    "without_labour_conditions": 0.50,
+    "from_2036_to_2040": 0.30,
+    "source": "Income Tax Act, section 127.44, as amended by S.C. 2026, c. 3; Canada Revenue Agency, Carbon Capture, Utilization, and Storage Investment Tax Credit"
+  },
+  "project_cost_cad_m": {
+    "value": 58,
+    "note": "Reported as more than C$58 million. Not all of it is eligible equipment, so a credit on the whole amount is a ceiling.",
+    "source": "Emissions Reduction Alberta, release, June 25, 2025"
+  },
+  "smallest_eight_figure_loan_cad_m": {
+    "value": 10,
+    "source": "The Canadian Press, December 9, 2026: the company called the loan an eight-figure amount"
+  },
+  "prime_rate": {
+    "value": 0.0495,
+    "source": "Canadian banks' prime rate from December 10, 2026"
+  },
+  "wait_months": {
+    "value": 18,
+    "note": "Our assumption: equipment bought in January 2027 by a company with a December year-end, which files its return at the deadline six months after the year ends. Assessment can take longer."
+  },
+  "private_grant": {
+    "usd_m": 40,
+    "cad_per_usd": 1.4378,
+    "source": "Breakthrough Energy Catalyst grant, December 18, 2024; exchange rate of December 10, 2026"
+  },
+  "loan_share_of_credit": {
+    "values": [0.8, 1.0],
+    "note": "Our assumption. The loan's terms are not public."
+  }
+}
